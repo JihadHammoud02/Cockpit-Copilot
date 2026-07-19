@@ -1,0 +1,1484 @@
+<!DOCTYPE html><html><head>
+      <title>TECHNICAL_DOCUMENTATION</title>
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      
+      <link rel="stylesheet" href="file:////home/jihad/.vscode-server/extensions/shd101wyy.markdown-preview-enhanced-0.8.29/crossnote/dependencies/katex/katex.min.css">
+      
+      
+      
+      
+      
+      
+      
+      <style>
+      code[class*=language-],pre[class*=language-]{color:#333;background:0 0;font-family:Consolas,"Liberation Mono",Menlo,Courier,monospace;text-align:left;white-space:pre;word-spacing:normal;word-break:normal;word-wrap:normal;line-height:1.4;-moz-tab-size:8;-o-tab-size:8;tab-size:8;-webkit-hyphens:none;-moz-hyphens:none;-ms-hyphens:none;hyphens:none}pre[class*=language-]{padding:.8em;overflow:auto;border-radius:3px;background:#f5f5f5}:not(pre)>code[class*=language-]{padding:.1em;border-radius:.3em;white-space:normal;background:#f5f5f5}.token.blockquote,.token.comment{color:#969896}.token.cdata{color:#183691}.token.doctype,.token.macro.property,.token.punctuation,.token.variable{color:#333}.token.builtin,.token.important,.token.keyword,.token.operator,.token.rule{color:#a71d5d}.token.attr-value,.token.regex,.token.string,.token.url{color:#183691}.token.atrule,.token.boolean,.token.code,.token.command,.token.constant,.token.entity,.token.number,.token.property,.token.symbol{color:#0086b3}.token.prolog,.token.selector,.token.tag{color:#63a35c}.token.attr-name,.token.class,.token.class-name,.token.function,.token.id,.token.namespace,.token.pseudo-class,.token.pseudo-element,.token.url-reference .token.variable{color:#795da3}.token.entity{cursor:help}.token.title,.token.title .token.punctuation{font-weight:700;color:#1d3e81}.token.list{color:#ed6a43}.token.inserted{background-color:#eaffea;color:#55a532}.token.deleted{background-color:#ffecec;color:#bd2c00}.token.bold{font-weight:700}.token.italic{font-style:italic}.language-json .token.property{color:#183691}.language-markup .token.tag .token.punctuation{color:#333}.language-css .token.function,code.language-css{color:#0086b3}.language-yaml .token.atrule{color:#63a35c}code.language-yaml{color:#183691}.language-ruby .token.function{color:#333}.language-markdown .token.url{color:#795da3}.language-makefile .token.symbol{color:#795da3}.language-makefile .token.variable{color:#183691}.language-makefile .token.builtin{color:#0086b3}.language-bash .token.keyword{color:#0086b3}pre[data-line]{position:relative;padding:1em 0 1em 3em}pre[data-line] .line-highlight-wrapper{position:absolute;top:0;left:0;background-color:transparent;display:block;width:100%}pre[data-line] .line-highlight{position:absolute;left:0;right:0;padding:inherit 0;margin-top:1em;background:hsla(24,20%,50%,.08);background:linear-gradient(to right,hsla(24,20%,50%,.1) 70%,hsla(24,20%,50%,0));pointer-events:none;line-height:inherit;white-space:pre}pre[data-line] .line-highlight:before,pre[data-line] .line-highlight[data-end]:after{content:attr(data-start);position:absolute;top:.4em;left:.6em;min-width:1em;padding:0 .5em;background-color:hsla(24,20%,50%,.4);color:#f4f1ef;font:bold 65%/1.5 sans-serif;text-align:center;vertical-align:.3em;border-radius:999px;text-shadow:none;box-shadow:0 1px #fff}pre[data-line] .line-highlight[data-end]:after{content:attr(data-end);top:auto;bottom:.4em}html body{font-family:'Helvetica Neue',Helvetica,'Segoe UI',Arial,freesans,sans-serif;font-size:16px;line-height:1.6;color:#333;background-color:#fff;overflow:initial;box-sizing:border-box;word-wrap:break-word}html body>:first-child{margin-top:0}html body h1,html body h2,html body h3,html body h4,html body h5,html body h6{line-height:1.2;margin-top:1em;margin-bottom:16px;color:#000}html body h1{font-size:2.25em;font-weight:300;padding-bottom:.3em}html body h2{font-size:1.75em;font-weight:400;padding-bottom:.3em}html body h3{font-size:1.5em;font-weight:500}html body h4{font-size:1.25em;font-weight:600}html body h5{font-size:1.1em;font-weight:600}html body h6{font-size:1em;font-weight:600}html body h1,html body h2,html body h3,html body h4,html body h5{font-weight:600}html body h5{font-size:1em}html body h6{color:#5c5c5c}html body strong{color:#000}html body del{color:#5c5c5c}html body a:not([href]){color:inherit;text-decoration:none}html body a{color:#08c;text-decoration:none}html body a:hover{color:#00a3f5;text-decoration:none}html body img{max-width:100%}html body>p{margin-top:0;margin-bottom:16px;word-wrap:break-word}html body>ol,html body>ul{margin-bottom:16px}html body ol,html body ul{padding-left:2em}html body ol.no-list,html body ul.no-list{padding:0;list-style-type:none}html body ol ol,html body ol ul,html body ul ol,html body ul ul{margin-top:0;margin-bottom:0}html body li{margin-bottom:0}html body li.task-list-item{list-style:none}html body li>p{margin-top:0;margin-bottom:0}html body .task-list-item-checkbox{margin:0 .2em .25em -1.8em;vertical-align:middle}html body .task-list-item-checkbox:hover{cursor:pointer}html body blockquote{margin:16px 0;font-size:inherit;padding:0 15px;color:#5c5c5c;background-color:#f0f0f0;border-left:4px solid #d6d6d6}html body blockquote>:first-child{margin-top:0}html body blockquote>:last-child{margin-bottom:0}html body hr{height:4px;margin:32px 0;background-color:#d6d6d6;border:0 none}html body table{margin:10px 0 15px 0;border-collapse:collapse;border-spacing:0;display:block;width:100%;overflow:auto;word-break:normal;word-break:keep-all}html body table th{font-weight:700;color:#000}html body table td,html body table th{border:1px solid #d6d6d6;padding:6px 13px}html body dl{padding:0}html body dl dt{padding:0;margin-top:16px;font-size:1em;font-style:italic;font-weight:700}html body dl dd{padding:0 16px;margin-bottom:16px}html body code{font-family:Menlo,Monaco,Consolas,'Courier New',monospace;font-size:.85em;color:#000;background-color:#f0f0f0;border-radius:3px;padding:.2em 0}html body code::after,html body code::before{letter-spacing:-.2em;content:'\00a0'}html body pre>code{padding:0;margin:0;word-break:normal;white-space:pre;background:0 0;border:0}html body .highlight{margin-bottom:16px}html body .highlight pre,html body pre{padding:1em;overflow:auto;line-height:1.45;border:#d6d6d6;border-radius:3px}html body .highlight pre{margin-bottom:0;word-break:normal}html body pre code,html body pre tt{display:inline;max-width:initial;padding:0;margin:0;overflow:initial;line-height:inherit;word-wrap:normal;background-color:transparent;border:0}html body pre code:after,html body pre code:before,html body pre tt:after,html body pre tt:before{content:normal}html body blockquote,html body dl,html body ol,html body p,html body pre,html body ul{margin-top:0;margin-bottom:16px}html body kbd{color:#000;border:1px solid #d6d6d6;border-bottom:2px solid #c7c7c7;padding:2px 4px;background-color:#f0f0f0;border-radius:3px}@media print{html body{background-color:#fff}html body h1,html body h2,html body h3,html body h4,html body h5,html body h6{color:#000;page-break-after:avoid}html body blockquote{color:#5c5c5c}html body pre{page-break-inside:avoid}html body table{display:table}html body img{display:block;max-width:100%;max-height:100%}html body code,html body pre{word-wrap:break-word;white-space:pre}}.markdown-preview{width:100%;height:100%;box-sizing:border-box}.markdown-preview ul{list-style:disc}.markdown-preview ul ul{list-style:circle}.markdown-preview ul ul ul{list-style:square}.markdown-preview ol{list-style:decimal}.markdown-preview ol ol,.markdown-preview ul ol{list-style-type:lower-roman}.markdown-preview ol ol ol,.markdown-preview ol ul ol,.markdown-preview ul ol ol,.markdown-preview ul ul ol{list-style-type:lower-alpha}.markdown-preview .newpage,.markdown-preview .pagebreak{page-break-before:always}.markdown-preview pre.line-numbers{position:relative;padding-left:3.8em;counter-reset:linenumber}.markdown-preview pre.line-numbers>code{position:relative}.markdown-preview pre.line-numbers .line-numbers-rows{position:absolute;pointer-events:none;top:1em;font-size:100%;left:0;width:3em;letter-spacing:-1px;border-right:1px solid #999;-webkit-user-select:none;-moz-user-select:none;-ms-user-select:none;user-select:none}.markdown-preview pre.line-numbers .line-numbers-rows>span{pointer-events:none;display:block;counter-increment:linenumber}.markdown-preview pre.line-numbers .line-numbers-rows>span:before{content:counter(linenumber);color:#999;display:block;padding-right:.8em;text-align:right}.markdown-preview .mathjax-exps .MathJax_Display{text-align:center!important}.markdown-preview:not([data-for=preview]) .code-chunk .code-chunk-btn-group{display:none}.markdown-preview:not([data-for=preview]) .code-chunk .status{display:none}.markdown-preview:not([data-for=preview]) .code-chunk .output-div{margin-bottom:16px}.markdown-preview .md-toc{padding:0}.markdown-preview .md-toc .md-toc-details{margin:0;padding:0;border:none}.markdown-preview .md-toc summary.md-toc-link-wrapper{cursor:pointer;list-style-position:outside}.markdown-preview .md-toc summary.md-toc-link-wrapper::marker{font-size:.85em}.markdown-preview .md-toc .md-toc-link-wrapper .md-toc-link{display:inline;padding:.25rem 0}.markdown-preview .md-toc .md-toc-link-wrapper .md-toc-link div,.markdown-preview .md-toc .md-toc-link-wrapper .md-toc-link p{display:inline}.markdown-preview .md-toc .md-toc-link-wrapper.highlighted .md-toc-link{font-weight:800}.markdown-preview .md-toc .md-toc-link-wrapper[data-level='0']{margin-left:12px}.markdown-preview .md-toc .md-toc-link-wrapper[data-level='1']{margin-left:28px}.markdown-preview .md-toc .md-toc-link-wrapper[data-level='2']{margin-left:44px}.markdown-preview .md-toc .md-toc-link-wrapper[data-level='3']{margin-left:60px}.markdown-preview .md-toc .md-toc-link-wrapper[data-level='4']{margin-left:76px}.markdown-preview .md-toc .md-toc-link-wrapper[data-level='5']{margin-left:80px}.markdown-preview a.tag,.markdown-preview a.tag:active,.markdown-preview a.tag:link,.markdown-preview a.tag:visited,.markdown-preview span.tag:not(.token){display:inline-block;background-color:var(--vscode-badge-background,rgba(127,127,127,.18));color:var(--vscode-badge-foreground,currentColor);border-radius:2em;font-size:.85em;font-weight:500;padding:.05em .55em;line-height:1.5;white-space:nowrap;text-decoration:none;text-shadow:none;box-shadow:none;transition:background-color .12s ease,opacity .12s ease}.markdown-preview a.tag{cursor:pointer}.markdown-preview a.tag:focus,.markdown-preview a.tag:hover{background-color:var(--vscode-badge-background,rgba(127,127,127,.32));color:var(--vscode-badge-foreground,currentColor);opacity:.85;text-decoration:none;outline:0}.markdown-preview .wikilink-embed-content{border-left:3px solid var(--vscode-textBlockQuote-border,rgba(128,128,128,.3));background:var(--vscode-textBlockQuote-background,rgba(128,128,128,.05));margin:.5em 0;padding:.5em .75em;border-radius:0 3px 3px 0}.markdown-preview .wikilink-embed-content.wikilink-embed-error{border-left-color:var(--vscode-errorForeground,#cf222e);color:var(--vscode-errorForeground,#cf222e);font-style:italic;opacity:.8}.markdown-preview .wikilink-embed-content h1:first-child,.markdown-preview .wikilink-embed-content h2:first-child,.markdown-preview .wikilink-embed-content h3:first-child,.markdown-preview .wikilink-embed-content h4:first-child,.markdown-preview .wikilink-embed-content h5:first-child,.markdown-preview .wikilink-embed-content h6:first-child{margin-top:.25em}.markdown-preview .wikilink-embed-content .wikilink-embed-content{margin:.25em 0;padding:.25em .5em}.markdown-preview .block-id{display:none}.scrollbar-style::-webkit-scrollbar{width:8px}.scrollbar-style::-webkit-scrollbar-track{border-radius:10px;background-color:transparent}.scrollbar-style::-webkit-scrollbar-thumb{border-radius:5px;background-color:rgba(150,150,150,.66);border:4px solid rgba(150,150,150,.66);background-clip:content-box}html body[for=html-export]:not([data-presentation-mode]){position:relative;width:100%;height:100%;top:0;left:0;margin:0;padding:0;overflow:auto}html body[for=html-export]:not([data-presentation-mode]) .markdown-preview{position:relative;top:0;min-height:100vh}@media screen and (min-width:914px){html body[for=html-export]:not([data-presentation-mode]) .markdown-preview{padding:2em calc(50% - 457px + 2em)}}@media screen and (max-width:914px){html body[for=html-export]:not([data-presentation-mode]) .markdown-preview{padding:2em}}@media screen and (max-width:450px){html body[for=html-export]:not([data-presentation-mode]) .markdown-preview{font-size:14px!important;padding:1em}}@media print{html body[for=html-export]:not([data-presentation-mode]) #sidebar-toc-btn{display:none}}html body[for=html-export]:not([data-presentation-mode]) #sidebar-toc-btn{position:fixed;bottom:8px;left:8px;font-size:28px;cursor:pointer;color:inherit;z-index:99;width:32px;text-align:center;opacity:.4}html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] #sidebar-toc-btn{opacity:1}html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .md-sidebar-toc{position:fixed;top:0;left:0;width:300px;height:100%;padding:32px 0 48px 0;font-size:14px;box-shadow:0 0 4px rgba(150,150,150,.33);box-sizing:border-box;overflow:auto;background-color:inherit}html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .md-sidebar-toc::-webkit-scrollbar{width:8px}html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .md-sidebar-toc::-webkit-scrollbar-track{border-radius:10px;background-color:transparent}html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .md-sidebar-toc::-webkit-scrollbar-thumb{border-radius:5px;background-color:rgba(150,150,150,.66);border:4px solid rgba(150,150,150,.66);background-clip:content-box}html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .md-sidebar-toc a{text-decoration:none}html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .md-sidebar-toc .md-toc{padding:0 16px}html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .md-sidebar-toc .md-toc .md-toc-details{margin:0;padding:0;border:none}html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .md-sidebar-toc .md-toc .md-toc-link-wrapper .md-toc-link{display:inline;padding:.25rem 0}html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .md-sidebar-toc .md-toc .md-toc-link-wrapper .md-toc-link div,html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .md-sidebar-toc .md-toc .md-toc-link-wrapper .md-toc-link p{display:inline}html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .md-sidebar-toc .md-toc .md-toc-link-wrapper.highlighted .md-toc-link{font-weight:800}html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .md-sidebar-toc .md-toc .md-toc-link-wrapper[data-level='0']{padding-left:0}html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .md-sidebar-toc .md-toc .md-toc-link-wrapper[data-level='1']{padding-left:16px}html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .md-sidebar-toc .md-toc .md-toc-link-wrapper[data-level='2']{padding-left:32px}html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .md-sidebar-toc .md-toc .md-toc-link-wrapper[data-level='3']{padding-left:48px}html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .md-sidebar-toc .md-toc .md-toc-link-wrapper[data-level='4']{padding-left:64px}html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .md-sidebar-toc .md-toc .md-toc-link-wrapper[data-level='5']{padding-left:80px}html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .markdown-preview{left:300px;width:calc(100% - 300px);padding:2em calc(50% - 457px - 300px / 2);margin:0;box-sizing:border-box}@media screen and (max-width:1274px){html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .markdown-preview{padding:2em}}@media screen and (max-width:450px){html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .markdown-preview{width:100%}}html body[for=html-export]:not([data-presentation-mode]):not([html-show-sidebar-toc]) .markdown-preview{left:50%;transform:translateX(-50%)}html body[for=html-export]:not([data-presentation-mode]):not([html-show-sidebar-toc]) .md-sidebar-toc{display:none}
+/* Please visit the URL below for more information: */
+/*   https://shd101wyy.github.io/markdown-preview-enhanced/#/customize-css */
+
+      </style>
+      <script type="text/javascript">
+  document.addEventListener("DOMContentLoaded", function () {
+    // your code here
+  });
+</script>
+    </head>
+    <body for="html-export">
+      <div class="crossnote markdown-preview  ">
+      
+<h1 id="cockpit-copilot--technical-documentation">Cockpit Copilot — Technical Documentation </h1>
+<p><strong>Complete Implementation Reference</strong><br>
+Version: 0.1 | Python 3.11+ | Node.js 20+</p>
+<hr>
+<h2 id="table-of-contents">Table of Contents </h2>
+<ol>
+<li><a href="#1-system-overview">System Overview</a></li>
+<li><a href="#2-system-architecture">System Architecture</a></li>
+<li><a href="#3-repository-structure">Repository Structure</a></li>
+<li><a href="#4-component-1--the-proxy">Component 1 — The Proxy</a></li>
+<li><a href="#5-session-inference-engine">Session Inference Engine</a></li>
+<li><a href="#6-local-storage">Local Storage</a></li>
+<li><a href="#7-component-2--central-monitor-server">Component 2 — Central Monitor Server</a></li>
+<li><a href="#8-component-3--terminal-dashboard">Component 3 — Terminal Dashboard</a></li>
+<li><a href="#9-developer-setup">Developer Setup</a></li>
+<li><a href="#10-tool-compatibility">Tool Compatibility</a></li>
+<li><a href="#11-what-cannot-be-observed">What Cannot Be Observed</a></li>
+</ol>
+<hr>
+<h2 id="1-system-overview">1. System Overview </h2>
+<h3 id="11-what-the-system-does-and-why">1.1 What the System Does and Why </h3>
+<p>Cockpit Copilot is a passive observability layer for AI coding agents. It intercepts every HTTP request an agent makes to an upstream LLM API — capturing the prompt, the model, the token counts, the response, and the duration — and feeds that telemetry to a live terminal dashboard without the agent ever knowing the proxy exists.</p>
+<p>The central design constraint is <strong>zero developer friction</strong>: no code changes, no workflow changes, no per-project configuration. A developer sets two environment variables once, and every agent session on their machine is tracked forever thereafter.</p>
+<p>The system has three runtime components:</p>
+<ul>
+<li><strong>The Proxy</strong> — an HTTP server running on <code>localhost:8080</code> that intercepts LLM API requests from Cursor, Claude Code, and Codex CLI, forwards them transparently to the real upstream API, and collects telemetry from the round-trip.</li>
+<li><strong>The Central Monitor Server</strong> — an HTTP server running on <code>localhost:3000</code> that receives events from the proxy, aggregates them into sessions, and exposes a REST API and Server-Sent Events stream for live consumers.</li>
+<li><strong>The Terminal Dashboard</strong> — a terminal UI that connects to the SSE stream and renders a live table of all active agent sessions.</li>
+</ul>
+<h3 id="12-why-alternatives-were-rejected">1.2 Why Alternatives Were Rejected </h3>
+<h4 id="mcp-server-the-current-codebase">MCP Server (the current codebase) </h4>
+<p>The existing <code>cockpit_copilot/</code> Python package uses an MCP server that agents voluntarily call. This works, but it has four fundamental reliability problems:</p>
+<ol>
+<li><strong>Instruction-dependent</strong>: the agent must read <code>.github/copilot-instructions.md</code> and decide to call the tools. If the instruction file is absent, corrupted, or ignored in a new context window, no tracking happens.</li>
+<li><strong>The agent can forget</strong>: context window pressure or instruction priority ranking can cause the agent to skip <code>start_session</code>, <code>heartbeat</code>, or <code>complete_session</code> calls entirely.</li>
+<li><strong>No data if the agent crashes</strong>: if the agent process crashes mid-task, <code>fail_session</code> is never called. The dashboard never learns the session ended.</li>
+<li><strong>Self-reported timing is unreliable</strong>: the agent reports when it <em>thinks</em> it started and finished. Network latency, model latency, and retry delays are invisible.</li>
+</ol>
+<p>The proxy approach eliminates all four: it observes traffic at the network layer, so silence is itself a signal, timing is wall-clock accurate, and the agent has no opinion about whether to be tracked.</p>
+<h4 id="vs-code-extension-api">VS Code Extension API </h4>
+<p>VS Code exposes several APIs that appear relevant but are all dead ends:</p>
+<ul>
+<li><code>vscode.chat</code> registers an extension as a chat <em>participant</em> — it becomes a target for <code>@myextension</code> mentions. It receives inbound requests sent to it; it cannot observe requests sent to Copilot or any other participant.</li>
+<li><code>vscode.lm</code> provides metadata about available language models (name, vendor, family, token limits) and lets an extension <em>send</em> requests. It does not expose any event stream for requests other extensions are making.</li>
+<li><code>Copilot Chat</code> is a sealed, first-party extension. It emits no public events, exposes no observable internal state, and its API surface is intentionally empty from the perspective of third-party extensions.</li>
+</ul>
+<p>There is no supported VS Code extension API that lets an observer watch what another extension is sending to an LLM. The proxy approach works around this entirely by operating one layer below VS Code.</p>
+<h4 id="log-file-parsing">Log File Parsing </h4>
+<p>Cursor, Claude Code, and Codex CLI each write varying amounts of diagnostic output to log files. The practical problems:</p>
+<ul>
+<li><strong>Undocumented</strong>: log file locations and formats are internal implementation details, not APIs.</li>
+<li><strong>Fragile</strong>: a single version bump can change the log schema, the path, or the log level thresholds that determine what gets written.</li>
+<li><strong>Incomplete</strong>: token counts, model parameters, and structured request/response data are rarely present in human-readable logs.</li>
+<li><strong>Async</strong>: log writes happen at unspecified intervals; a parse-based system would need polling with unpredictable latency.</li>
+</ul>
+<h4 id="network-level-mitm">Network-Level MITM </h4>
+<p>A system-level HTTPS MITM intercepts all TLS traffic by installing a custom root certificate into the OS certificate store. The problems:</p>
+<ul>
+<li><strong>Requires root/admin privileges</strong> to install the certificate.</li>
+<li><strong>Invasive</strong>: the certificate applies to all HTTPS traffic on the machine, not just agent traffic. It is a significant security change.</li>
+<li><strong>Blocked by corporate IT</strong>: most corporate endpoint management systems flag or block custom root certificate installation.</li>
+<li><strong>Breaks certificate pinning</strong>: some tools and services use certificate pinning and will refuse connections when a MITM certificate is detected.</li>
+</ul>
+<p>The proxy approach is not a MITM. It works because the agents voluntarily redirect their traffic via <code>OPENAI_BASE_URL</code> / <code>ANTHROPIC_BASE_URL</code>. No certificate installation required.</p>
+<h3 id="13-why-the-proxy-approach-works">1.3 Why the Proxy Approach Works </h3>
+<h4 id="environment-variable-compliance">Environment Variable Compliance </h4>
+<p>All three primary target tools read standard environment variables to determine where to send LLM API requests:</p>
+<ul>
+<li><strong>Claude Code</strong> respects <code>ANTHROPIC_BASE_URL</code>. When set to <code>http://localhost:8080</code>, all requests to <code>api.anthropic.com</code> are sent to the proxy instead.</li>
+<li><strong>Cursor</strong> respects <code>OPENAI_BASE_URL</code>. When set to <code>http://localhost:8080</code>, all requests to <code>api.openai.com</code> are sent to the proxy instead.</li>
+<li><strong>Codex CLI</strong> respects <code>OPENAI_BASE_URL</code> identically to Cursor.</li>
+</ul>
+<p>Setting these two variables in <code>~/.zshrc</code> or <code>~/.bashrc</code> is sufficient to capture traffic from all three tools in every terminal session, every VS Code window, and every IDE that inherits the shell environment.</p>
+<h4 id="zero-latency-impact">Zero Latency Impact </h4>
+<p>The proxy does not buffer the response before forwarding it. Each Server-Sent Events chunk is written to the client socket immediately as it arrives from the upstream API. From the agent's perspective, the proxy is invisible — response time is unchanged.</p>
+<p>The proxy does accumulate raw SSE lines in memory during the stream. That accumulation happens concurrently with forwarding; it is not on the forwarding critical path.</p>
+<h4 id="zero-agent-instruction-pollution">Zero Agent Instruction Pollution </h4>
+<p>The agent sends requests to <code>http://localhost:8080</code> and receives responses that are byte-for-byte identical to what the real upstream API would return. The proxy never injects tokens, never modifies request bodies, and never adds response fields. The agent cannot distinguish the proxied path from the direct path.</p>
+<hr>
+<h2 id="2-system-architecture">2. System Architecture </h2>
+<h3 id="21-full-system-diagram">2.1 Full System Diagram </h3>
+<pre data-role="codeBlock" data-info="" class="language-text"><code>┌─────────────────────────────────────────────────────────────────────────┐
+│  DEVELOPER MACHINE                                                      │
+│                                                                         │
+│  ┌────────────────────────────────────────────────────────────────────┐ │
+│  │  Agent Tool  (Cursor / Claude Code / Codex CLI)                    │ │
+│  │                                                                    │ │
+│  │  OPENAI_BASE_URL=http://localhost:8080                             │ │
+│  │  ANTHROPIC_BASE_URL=http://localhost:8080                          │ │
+│  └────────────────────────────┬───────────────────────────────────────┘ │
+│                               │  HTTP  POST /v1/messages                │
+│                               │  or    POST /v1/chat/completions        │
+│                               ▼                                         │
+│  ┌────────────────────────────────────────────────────────────────────┐ │
+│  │  PROXY  (localhost:8080)                                           │ │
+│  │                                                                    │ │
+│  │  ┌─────────────────────────────────────────────────────────────┐  │ │
+│  │  │  On request received                                         │  │ │
+│  │  │    1. Read and buffer full request body                      │  │ │
+│  │  │    2. Parse body as JSON                                      │  │ │
+│  │  │    3. Extract fields from headers + body (see §4.4)          │  │ │
+│  │  │    4. Call session inference → get or create session (§5)    │  │ │
+│  │  │    5. Forward request to upstream with original headers       │  │ │
+│  │  │       (Host header replaced; API key passed through)         │  │ │
+│  │  └─────────────────────────────────────────────────────────────┘  │ │
+│  │                               │  HTTPS upstream request            │ │
+│  │                               │                                    │ │
+│  │  ┌─────────────────────────────────────────────────────────────┐  │ │
+│  │  │  On response streaming                                       │  │ │
+│  │  │    6. Copy upstream response headers to client immediately   │  │ │
+│  │  │    7. For each SSE chunk:                                    │  │ │
+│  │  │       a. Write chunk to client socket (zero-buffer forward)  │  │ │
+│  │  │       b. Append raw line to in-memory accumulator            │  │ │
+│  │  │    8. On [DONE] or end of non-streaming response:            │  │ │
+│  │  │       a. Parse accumulated lines → full response text        │  │ │
+│  │  │       b. Extract token usage from last usage chunk           │  │ │
+│  │  │       c. Extract finish_reason                               │  │ │
+│  │  │       d. Compute duration (request received → [DONE])        │  │ │
+│  │  │       e. Append event to ~/.agent-monitor/traffic.jsonl      │  │ │
+│  │  │       f. POST event to central monitor server                │  │ │
+│  │  └─────────────────────────────────────────────────────────────┘  │ │
+│  └────────────────────────────────────────────────────────────────────┘ │
+│                    │                            │                        │
+│          HTTPS to upstream              HTTP POST /ingest               │
+│                    │                            │                        │
+│                    ▼                            ▼                        │
+│  ┌─────────────────────────┐  ┌──────────────────────────────────────┐  │
+│  │  Upstream LLM API       │  │  MONITOR SERVER  (localhost:3000)    │  │
+│  │                         │  │                                      │  │
+│  │  api.anthropic.com      │  │  POST /ingest    → upsert session    │  │
+│  │  api.openai.com         │  │  GET  /sessions  → list sessions     │  │
+│  │                         │  │  GET  /sessions/:id → single session │  │
+│  └─────────────────────────┘  │  GET  /stats     → status counts     │  │
+│                               │  GET  /events    → SSE live stream   │  │
+│                               │                                      │  │
+│                               │  Map&lt;sessionId, Session&gt; in memory   │  │
+│                               │  Sessions older than 24h pruned      │  │
+│                               └──────────────────┬───────────────────┘  │
+│                                                  │  GET /events (SSE)   │
+│                                                  ▼                      │
+│  ┌────────────────────────────────────────────────────────────────────┐ │
+│  │  TERMINAL DASHBOARD  (ink / React for terminal)                    │ │
+│  │                                                                    │ │
+│  │  Header:  ● 3 RUNNING  ⧗ 1 WAITING  ✓ 5 FINISHED  ▣ 12 ARCHIVED  │ │
+│  │                                                                    │ │
+│  │  ID    TITLE                 TOOL         MODEL         STATUS     │ │
+│  │  a1b2  Refactor auth...      claude-code  sonnet-4-5   ● running  │ │
+│  │  c3d4  Fix SQL N+1...        cursor       gpt-4o       ⧗ waiting  │ │
+│  │                                                                    │ │
+│  │  ↑/↓ Navigate   f Filter   s Sort   q Quit                        │ │
+│  └────────────────────────────────────────────────────────────────────┘ │
+│                                                                         │
+│  LOCAL STORAGE                                                          │
+│  ~/.agent-monitor/traffic.jsonl  — append-only, one JSON object/line   │
+└─────────────────────────────────────────────────────────────────────────┘
+</code></pre><hr>
+<h2 id="3-repository-structure">3. Repository Structure </h2>
+<p>Files marked <strong>[exists]</strong> are currently implemented. Files marked <strong>[to create]</strong> need to be built.</p>
+<pre data-role="codeBlock" data-info="" class="language-text"><code>CockpitCopilot/
+│
+├── cockpit_copilot/                    [exists] Python package — MCP-based agent tracking
+│   ├── __init__.py                     [exists] Package marker
+│   ├── config.py                       [exists] Reads COCKPIT_DB and COCKPIT_STALE_AFTER env vars
+│   ├── server.py                       [exists] FastMCP server exposing 6 MCP tools to agents
+│   ├── setup.py                        [exists] Workspace bootstrapper (writes mcp.json + instructions)
+│   ├── db/
+│   │   ├── __init__.py                 [exists] Package marker
+│   │   ├── database.py                 [exists] SQLite init, CREATE TABLE schema, get_connection() context manager
+│   │   └── models.py                   [exists] Pydantic models: AgentSession, SessionEvent, Status, Phase, EventType
+│   ├── services/
+│   │   ├── __init__.py                 [exists] Package marker
+│   │   └── session_service.py          [exists] All session state transitions — no MCP dependency
+│   └── dashboard/
+│       ├── __init__.py                 [exists] Package marker
+│       └── app.py                      [exists] Textual TUI — polls SQLite every second, renders session table
+│
+├── src/                                [to create] Node.js/TypeScript proxy system
+│   ├── proxy.ts                        [to create] HTTP proxy entry point; routes requests, coordinates all subsystems
+│   ├── session.ts                      [to create] Session inference engine; derives sessions from request patterns
+│   ├── storage.ts                      [to create] JSONL writer for ~/.agent-monitor/traffic.jsonl
+│   ├── server.ts                       [to create] Central monitor server — REST endpoints + SSE stream
+│   ├── dashboard.tsx                   [to create] ink-based terminal dashboard (React for terminal)
+│   └── types.ts                        [to create] Shared TypeScript interfaces: RawEvent, Session, SessionStatus, Phase
+│
+├── tests/                              [exists] Python test suite
+│   ├── test_session_service.py         [exists] SessionService unit tests (9 cases, in-memory SQLite fixtures)
+│   └── test_tools.py                   [exists] MCP tool integration tests (mocked SessionService)
+│
+├── docs/
+│   ├── architecture.md                 [exists] MCP server component architecture diagram
+│   ├── reference.md                    [exists] Full MCP tool API reference
+│   └── tech-stack.md                   [exists] Language choice rationale (Python vs TypeScript)
+│
+├── .vscode/
+│   └── mcp.json                        [exists] VS Code MCP server config — launches cockpit_copilot.server
+│
+├── .github/
+│   └── copilot-instructions.md         [exists] Agent behavior instructions appended by cockpit-setup
+│
+├── .cockpit/
+│   └── cockpit.sqlite                  [exists] SQLite DB for the Python MCP system (auto-created by init_db())
+│
+├── package.json                        [to create] Node.js dependencies and npm scripts (proxy, server, dashboard)
+├── tsconfig.json                       [to create] TypeScript compiler configuration
+├── pyproject.toml                      [exists] Python package config; defines cockpit-server, cockpit-dashboard, cockpit-setup CLI commands
+├── GETTING_STARTED.txt                 [exists] Plain-text quick-start guide
+├── README.md                           [exists] Project readme with architecture diagram and MCP tool reference
+├── readme.md                           [exists] Extended product spec — positioning, MVP scope, UI specification
+└── TECHNICAL_DOCUMENTATION.md         [this file]
+</code></pre><hr>
+<h2 id="4-component-1--the-proxy">4. Component 1 — The Proxy </h2>
+<p>The proxy is a single Node.js HTTP server. All logic lives in <code>src/proxy.ts</code>. On startup it creates one HTTP server, reads developer identity from git, and begins listening. It has no persistent state of its own — session state belongs to the Session Inference Engine.</p>
+<h3 id="41-entry-point">4.1 Entry Point </h3>
+<p><strong>Server creation</strong></p>
+<p>The proxy creates a <code>http.Server</code> using Node's built-in <code>http</code> module. All incoming requests are handled by a single <code>requestHandler</code> function.</p>
+<p><strong>Port</strong></p>
+<p>The server listens on port <code>8080</code> by default. The port is read from the <code>PROXY_PORT</code> environment variable at startup. If the variable is unset, <code>8080</code> is used.</p>
+<p><strong>Developer identity</strong></p>
+<p>On startup, before the server begins listening, the proxy reads the developer's email address by running the shell command:</p>
+<pre data-role="codeBlock" data-info="" class="language-text"><code>git config user.email
+</code></pre><p>If this command fails (non-zero exit, empty output, or <code>git</code> not found), the fallback is <code>os.hostname()</code>. The resolved identity is stored in a module-level constant and stamped on every event object. It is never re-read after startup.</p>
+<p><strong>Upstream target determination</strong></p>
+<p>The proxy determines the upstream host from the request URL path:</p>
+<table>
+<thead>
+<tr>
+<th>Path prefix</th>
+<th>Upstream host</th>
+<th>API type</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>/v1/messages</code></td>
+<td><code>https://api.anthropic.com</code></td>
+<td>Anthropic (Claude Code)</td>
+</tr>
+<tr>
+<td><code>/v1/chat/completions</code></td>
+<td><code>https://api.openai.com</code></td>
+<td>OpenAI (Cursor, Codex CLI)</td>
+</tr>
+</tbody>
+</table>
+<p>Any other path returns HTTP 502 immediately. The upstream host is hard-coded; it is not taken from the original <code>Host</code> header (which would be <code>localhost:8080</code>).</p>
+<h3 id="42-request-handling--step-by-step">4.2 Request Handling — Step by Step </h3>
+<ol>
+<li>
+<p><strong>Buffer body</strong>: all incoming data chunks are concatenated into a single <code>Buffer</code>. The request handler does not respond until the full body has been received (<code>req.on('end')</code>).</p>
+</li>
+<li>
+<p><strong>Parse body</strong>: the buffered body is decoded as UTF-8 and parsed with <code>JSON.parse</code>. If parsing fails (malformed JSON), the request is forwarded as-is without telemetry extraction — this prevents the proxy from breaking non-JSON requests.</p>
+</li>
+<li>
+<p><strong>Extract fields</strong>: all fields listed in §4.4 are extracted from the parsed body and request headers. This extraction is synchronous and non-blocking.</p>
+</li>
+<li>
+<p><strong>Session inference</strong>: the extracted fields are passed to the session inference engine (§5), which returns the session ID, session title, and whether this is a new session. This call is synchronous.</p>
+</li>
+<li>
+<p><strong>Forward request upstream</strong>: a new HTTPS request is made to the upstream host, preserving the following from the original request:</p>
+<ul>
+<li>All request headers, verbatim.</li>
+<li>The <code>Authorization</code> header (contains the developer's API key — passed through unmodified, never logged).</li>
+<li>The complete request body (the original buffer, not the parsed JSON — ensures byte-for-byte fidelity).</li>
+<li>Only the <code>Host</code> header is replaced with the upstream host's domain.</li>
+</ul>
+</li>
+<li>
+<p><strong>The API key is never logged</strong>. The proxy checks for the presence of an <code>Authorization</code> header in the extracted fields but stores only a boolean <code>has_auth_header</code>, never the key value itself.</p>
+</li>
+</ol>
+<h3 id="43-streaming-response-handling">4.3 Streaming Response Handling </h3>
+<p><strong>Immediate header forwarding</strong></p>
+<p>When the upstream response headers arrive, they are immediately written to the client response using <code>res.writeHead(upstreamResponse.statusCode, upstreamResponse.headers)</code>. This ensures the client receives the correct <code>Content-Type: text/event-stream</code> header and begins reading the stream before any chunk arrives.</p>
+<p><strong>Per-chunk forwarding</strong></p>
+<p>For each data chunk emitted by the upstream response (<code>upstreamResponse.on('data', chunk =&gt; ...)</code>), the chunk is immediately written to the client socket (<code>res.write(chunk)</code>) and simultaneously appended to an in-memory array of raw lines (<code>rawLines.push(chunk.toString('utf8'))</code>). These two operations are sequential within the same event-loop tick; the client write always precedes the accumulation write to minimize any perceived latency.</p>
+<p><strong>[DONE] detection</strong></p>
+<p>The proxy scans each raw chunk for the literal string <code>[DONE]</code>. For OpenAI format, this appears as the line <code>data: [DONE]</code>. For Anthropic format, the stream ends with <code>data: {"type":"message_stop"}</code> — the proxy detects end-of-stream by the <code>message_stop</code> event type. Either signal triggers the completion handler.</p>
+<p><strong>Non-streaming responses</strong></p>
+<p>Some tools or configurations set <code>"stream": false</code> in the request body. In this case, the upstream returns a single JSON response body rather than SSE lines. The proxy buffers the full response body, writes it to the client, and parses it directly. The <code>choices[0].message.content</code> field (OpenAI) or <code>content[0].text</code> field (Anthropic) is used as the full response text.</p>
+<p><strong>On completion</strong></p>
+<p>After <code>[DONE]</code> or end of non-streaming response, the proxy performs all post-processing synchronously in the <code>upstreamResponse.on('end')</code> handler:</p>
+<ol>
+<li>Parse accumulated lines to reconstruct full response text (§4.5).</li>
+<li>Extract token usage from the last chunk's <code>usage</code> field.</li>
+<li>Extract <code>finish_reason</code> from the final chunk.</li>
+<li>Compute <code>duration_ms</code> = <code>Date.now()</code> at request arrival − <code>Date.now()</code> at <code>[DONE]</code>.</li>
+<li>Build the raw event object (all fields from §4.4).</li>
+<li>Write event to JSONL log (§6).</li>
+<li>Fire-and-forget POST to central monitor server (§7.1).</li>
+</ol>
+<p>The client connection is allowed to close naturally after the proxy finishes writing all chunks.</p>
+<h3 id="44-fields-extracted--exhaustive-list">4.4 Fields Extracted — Exhaustive List </h3>
+<p>Every field below is present in every raw event object written to JSONL and POSTed to the monitor server. Fields that are absent or unparseable default to <code>null</code>.</p>
+<p><strong>From request headers</strong></p>
+<table>
+<thead>
+<tr>
+<th>Field</th>
+<th>Header</th>
+<th>Notes</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>tool</code></td>
+<td><code>User-Agent</code></td>
+<td>Normalized to <code>cursor</code>, <code>claude-code</code>, <code>codex</code>, <code>windsurf</code>, or the raw string if unrecognized</td>
+</tr>
+<tr>
+<td><code>tool_version</code></td>
+<td><code>User-Agent</code></td>
+<td>Version segment extracted from User-Agent string</td>
+</tr>
+<tr>
+<td><code>request_id</code></td>
+<td><code>X-Request-Id</code></td>
+<td>Upstream-assigned request ID, echoed back by the API</td>
+</tr>
+<tr>
+<td><code>has_auth_header</code></td>
+<td><code>Authorization</code></td>
+<td>Boolean — <code>true</code> if header present, <code>false</code> otherwise. Key value is never stored</td>
+</tr>
+</tbody>
+</table>
+<p><strong>From request body</strong></p>
+<table>
+<thead>
+<tr>
+<th>Field</th>
+<th>JSON path</th>
+<th>Notes</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>model</code></td>
+<td><code>.model</code></td>
+<td>Full model ID string, e.g. <code>claude-sonnet-4-5-20251001</code></td>
+</tr>
+<tr>
+<td><code>temperature</code></td>
+<td><code>.temperature</code></td>
+<td>Float; <code>null</code> if not present</td>
+</tr>
+<tr>
+<td><code>max_tokens</code></td>
+<td><code>.max_tokens</code></td>
+<td>Integer; <code>null</code> if not present</td>
+</tr>
+<tr>
+<td><code>stream</code></td>
+<td><code>.stream</code></td>
+<td>Boolean</td>
+</tr>
+<tr>
+<td><code>message_count</code></td>
+<td><code>.messages.length</code></td>
+<td>Total number of messages in the request</td>
+</tr>
+<tr>
+<td><code>system_prompt</code></td>
+<td><code>.messages[i].content</code> where <code>.role === 'system'</code></td>
+<td>Content of the first system-role message; truncated to 500 characters</td>
+</tr>
+<tr>
+<td><code>first_user_message</code></td>
+<td><code>.messages[i].content</code> where <code>.role === 'user'</code></td>
+<td>Content of the first user-role message; used for session title and session ID derivation</td>
+</tr>
+<tr>
+<td><code>last_message_role</code></td>
+<td><code>.messages[messages.length - 1].role</code></td>
+<td>Role of the final message in the array</td>
+</tr>
+<tr>
+<td><code>tool_call_count_in_history</code></td>
+<td>Messages where <code>.tool_calls</code> exists</td>
+<td>Count of messages that contain tool call arrays</td>
+</tr>
+<tr>
+<td><code>tool_result_count_in_history</code></td>
+<td>Messages where <code>.role === 'tool'</code></td>
+<td>Count of tool-result messages</td>
+</tr>
+<tr>
+<td><code>tool_names_in_history</code></td>
+<td><code>.tool_calls[].function.name</code> across all messages</td>
+<td>Deduplicated list of tool function names called in the conversation history</td>
+</tr>
+<tr>
+<td><code>tool_arguments_in_history</code></td>
+<td><code>.tool_calls[].function.arguments</code> across all messages</td>
+<td>Array of raw argument strings corresponding to each tool call name</td>
+</tr>
+<tr>
+<td><code>available_tool_names</code></td>
+<td><code>.tools[].name</code></td>
+<td>Names of all tools available to the agent in this request</td>
+</tr>
+</tbody>
+</table>
+<p><strong>From response stream (reconstructed)</strong></p>
+<table>
+<thead>
+<tr>
+<th>Field</th>
+<th>Source</th>
+<th>Notes</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>response_text</code></td>
+<td>Concatenated delta content (§4.5)</td>
+<td>Full assistant response text</td>
+</tr>
+<tr>
+<td><code>input_tokens</code></td>
+<td>Usage field in stream</td>
+<td><code>usage.input_tokens</code> (Anthropic) or <code>usage.prompt_tokens</code> (OpenAI)</td>
+</tr>
+<tr>
+<td><code>output_tokens</code></td>
+<td>Usage field in stream</td>
+<td><code>usage.output_tokens</code> (Anthropic) or <code>usage.completion_tokens</code> (OpenAI)</td>
+</tr>
+<tr>
+<td><code>total_tokens</code></td>
+<td>Computed</td>
+<td><code>input_tokens + output_tokens</code></td>
+</tr>
+<tr>
+<td><code>finish_reason</code></td>
+<td>Final chunk</td>
+<td><code>stop</code>, <code>tool_calls</code>, <code>length</code>, <code>end_turn</code>, or <code>null</code></td>
+</tr>
+<tr>
+<td><code>response_tool_calls</code></td>
+<td>Final chunk</td>
+<td>Array of <code>{name, arguments}</code> objects when <code>finish_reason === 'tool_calls'</code></td>
+</tr>
+<tr>
+<td><code>duration_ms</code></td>
+<td>Wall clock</td>
+<td>Milliseconds from request buffered to <code>[DONE]</code> received</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Computed at extraction time</strong></p>
+<table>
+<thead>
+<tr>
+<th>Field</th>
+<th>Derivation</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>timestamp</code></td>
+<td><code>new Date().toISOString()</code> at request arrival</td>
+</tr>
+<tr>
+<td><code>developer</code></td>
+<td>Git email or hostname, read on proxy startup</td>
+</tr>
+<tr>
+<td><code>session_id</code></td>
+<td>See §5.1</td>
+</tr>
+<tr>
+<td><code>session_title</code></td>
+<td>See §5.2</td>
+</tr>
+</tbody>
+</table>
+<h3 id="45-parsed-chunk-format-for-both-api-formats">4.5 Parsed Chunk Format for Both API Formats </h3>
+<p>All SSE lines have the format <code>data: &lt;json&gt;\n\n</code>. The proxy splits the raw accumulated text on newlines, skips empty lines and lines not starting with <code>data: </code>, and JSON-parses each remaining <code>data: </code> line.</p>
+<p><strong>Anthropic format (Claude Code)</strong></p>
+<p>Anthropic streams a sequence of typed events. The proxy extracts text and usage as follows:</p>
+<pre data-role="codeBlock" data-info="" class="language-text"><code>Event type: content_block_delta
+JSON path for text delta:    data.delta.text
+Condition:                   data.delta.type === 'text_delta'
+Accumulation:                responseText += data.delta.text
+
+Event type: message_delta
+JSON path for usage:         data.usage.output_tokens  (output tokens only)
+
+Event type: message_start
+JSON path for usage:         data.message.usage.input_tokens  (input tokens)
+</code></pre><p>Full response text is built by concatenating all <code>text_delta</code> values in order. Usage is taken from the <code>message_delta</code> event's <code>usage.output_tokens</code> for output tokens and from the <code>message_start</code> event's <code>message.usage.input_tokens</code> for input tokens. If both events are absent (e.g. non-streaming response), usage is read from the top-level response <code>usage</code> object.</p>
+<p><code>finish_reason</code> is extracted from the <code>message_delta</code> event's <code>delta.stop_reason</code> field (<code>end_turn</code>, <code>tool_use</code>, <code>max_tokens</code>). The Anthropic value <code>end_turn</code> is normalized to <code>stop</code> and <code>tool_use</code> is normalized to <code>tool_calls</code> for consistency with the OpenAI naming convention used throughout the session layer.</p>
+<p><strong>OpenAI format (Cursor, Codex CLI)</strong></p>
+<p>OpenAI streams <code>chat.completion.chunk</code> objects. The proxy extracts text and usage as follows:</p>
+<pre data-role="codeBlock" data-info="" class="language-text"><code>JSON path for text delta:    data.choices[0].delta.content
+Condition:                   data.choices[0].delta.content !== null &amp;&amp; !== undefined
+Accumulation:                responseText += data.choices[0].delta.content
+
+JSON path for usage:         data.usage.prompt_tokens    (input)
+                             data.usage.completion_tokens (output)
+JSON path for finish_reason: data.choices[0].finish_reason
+</code></pre><p>Usage is typically present only in the final chunk (the one immediately before <code>data: [DONE]</code>). The proxy scans all chunks for a non-null <code>data.usage</code> field and uses the last one found.</p>
+<p><code>finish_reason</code> is read from <code>data.choices[0].finish_reason</code>. Earlier chunks have <code>finish_reason: null</code>; the final chunk has <code>finish_reason: "stop"</code>, <code>"tool_calls"</code>, or <code>"length"</code>.</p>
+<p>When <code>finish_reason === 'tool_calls'</code>, tool calls are extracted from <code>data.choices[0].delta.tool_calls</code> across all chunks where that field is present. Each entry has <code>{index, id, type, function: {name, arguments}}</code>.</p>
+<hr>
+<h2 id="5-session-inference-engine">5. Session Inference Engine </h2>
+<p>The session inference engine lives in <code>src/session.ts</code>. It is a pure function from the perspective of the proxy — it takes the extracted fields from one request and returns a session ID and session metadata. Internally it maintains a <code>Map&lt;sessionId, Session&gt;</code> in memory, which is the source of truth for the proxy's understanding of which session each request belongs to.</p>
+<h3 id="51-session-identity">5.1 Session Identity </h3>
+<p>A session is a sequence of API requests that belong to the same logical "task" from the same developer.</p>
+<p><strong>Primary path — Anthropic session header</strong></p>
+<p>When the request goes to the Anthropic API (<code>/v1/messages</code>), the proxy checks for:</p>
+<ul>
+<li>The <code>X-Anthropic-Session-Id</code> header</li>
+<li>The <code>anthropic-beta</code> header value for a session-scoped token</li>
+</ul>
+<p>If either is present and non-empty, its value is used verbatim as the session ID. This provides an exact session boundary when the client provides one.</p>
+<p><strong>Fallback — time-window hash</strong></p>
+<p>When no explicit session header is present (which is the common case for Claude Code and all OpenAI-format requests), the session ID is derived as a 6-character alphanumeric hash:</p>
+<pre data-role="codeBlock" data-info="" class="language-text"><code>Input to hash:
+  firstUserMessage  — content of first user-role message in the request
+  developerEmail    — git email or hostname read on proxy startup
+  timeWindow        — Math.floor(Date.now() / 300_000)
+                      (current Unix time in ms, divided by 5 minutes in ms)
+
+Hash algorithm:
+  1. Concatenate the three values with a null separator: firstUserMessage + '\0' + developerEmail + '\0' + timeWindow
+  2. Compute SHA-256 of the concatenated string
+  3. Take the first 6 characters of the lowercase hex digest
+
+Example:
+  Input:  "fix the login bug\0user@example.com\0350456"
+  SHA-256: "a1b2c3d4e5..."
+  Session ID: "a1b2c3"
+</code></pre><p>The time window ensures that requests from the same developer with the same initial message but separated by more than 5 minutes are assigned different session IDs. Requests within the same 5-minute window that share the same developer identity and opening user message are grouped into the same session, even across multiple API calls.</p>
+<p>When a request arrives with a session ID that already exists in the in-memory map, the existing session is updated. When the hash produces a session ID not yet in the map, a new session record is created.</p>
+<h3 id="52-session-title-extraction">5.2 Session Title Extraction </h3>
+<p>The session title is derived from the <code>first_user_message</code> field extracted from the request body. The derivation rules are applied in order:</p>
+<ol>
+<li><strong>Remove code blocks</strong>: replace all occurrences of triple-backtick blocks (<code>```...```</code>) with the literal string <code>[code]</code>.</li>
+<li><strong>Remove file content injections</strong>: remove any line that begins with the prefix <code>Here is the content of</code> (case-insensitive). These lines are injected by tools that embed file contents into the prompt and add noise to the title.</li>
+<li><strong>Collapse whitespace</strong>: replace sequences of newlines and tabs with a single space. Trim leading and trailing whitespace.</li>
+<li><strong>Truncate</strong>: if the resulting string is longer than 60 characters, truncate to 57 characters and append <code>...</code>.</li>
+</ol>
+<p>If <code>first_user_message</code> is null or empty (e.g. the first message in the array has no content field), the title defaults to the string <code>Untitled session</code>.</p>
+<h3 id="53-status-inference">5.3 Status Inference </h3>
+<p>Session status is inferred from the elapsed time since the last request in the session was received. It is not stored in the session object directly — it is computed on every read from <code>lastActivityAt</code>.</p>
+<table>
+<thead>
+<tr>
+<th>Status</th>
+<th>Condition</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>running</code></td>
+<td><code>lastActivityAt</code> was less than 10 seconds ago</td>
+<td>Agent is actively exchanging messages with the LLM</td>
+</tr>
+<tr>
+<td><code>waiting</code></td>
+<td><code>lastActivityAt</code> was 10–60 seconds ago</td>
+<td>Agent has paused; likely running a tool or waiting for user</td>
+</tr>
+<tr>
+<td><code>finished</code></td>
+<td><code>lastActivityAt</code> was 1–30 minutes ago</td>
+<td>Agent task has likely completed</td>
+</tr>
+<tr>
+<td><code>archived</code></td>
+<td><code>lastActivityAt</code> was more than 30 minutes ago</td>
+<td>Session is considered stale and hidden from default view</td>
+</tr>
+</tbody>
+</table>
+<p>All time thresholds are computed against <code>Date.now()</code> at read time, not at write time. The session status is therefore always current without requiring any background timer or status-update write.</p>
+<h3 id="54-agent-phase-inference">5.4 Agent Phase Inference </h3>
+<p>The agent phase describes what the agent was doing at the time of the most recent request. It is derived from two fields: the <code>last_message_role</code>/<code>tool_names_in_history</code> of the most recent request, and the <code>finish_reason</code> of the most recent response.</p>
+<table>
+<thead>
+<tr>
+<th>Phase</th>
+<th>Condition</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>reading_context</code></td>
+<td>The last message in the messages array is a tool result (<code>role === 'tool'</code> or <code>role === 'user'</code> with a <code>tool_use_id</code>) for a tool named <code>read_file</code></td>
+</tr>
+<tr>
+<td><code>writing_code</code></td>
+<td>The last message is a tool result for <code>write_file</code> or <code>edit_file</code> or <code>create_file</code></td>
+</tr>
+<tr>
+<td><code>running_terminal</code></td>
+<td>The last message is a tool result for <code>run_terminal</code>, <code>execute_command</code>, <code>bash</code>, or <code>terminal</code></td>
+</tr>
+<tr>
+<td><code>calling_tool</code></td>
+<td><code>finish_reason === 'tool_calls'</code> or <code>finish_reason === 'tool_use'</code> on the response</td>
+</tr>
+<tr>
+<td><code>responding</code></td>
+<td><code>finish_reason === 'stop'</code> or <code>finish_reason === 'end_turn'</code> on the response</td>
+</tr>
+<tr>
+<td><code>unknown</code></td>
+<td>None of the above conditions match</td>
+</tr>
+</tbody>
+</table>
+<p>Phase is stored on the session object and updated with every request.</p>
+<h3 id="55-files-touched">5.5 Files Touched </h3>
+<p>The proxy builds a deduplicated list of file paths that the agent has read or modified during the session.</p>
+<p><strong>Collection</strong>: on every request, the proxy scans the <code>messages</code> array for entries that have a <code>tool_calls</code> field. Within each tool call, if the function <code>name</code> is one of <code>read_file</code>, <code>write_file</code>, <code>edit_file</code>, or <code>create_file</code>, the <code>arguments</code> field is parsed as JSON and the <code>path</code> key is extracted.</p>
+<p><strong>Accumulation</strong>: extracted paths are added to a <code>Set&lt;string&gt;</code> on the session object. The Set ensures deduplication across all requests in the session.</p>
+<p><strong>Persistence</strong>: the set is serialized to an array when the session is written to JSONL or sent to the monitor server.</p>
+<p>The proxy does not attempt to normalize paths (no resolution of <code>./</code> or <code>../</code>). Paths are stored verbatim as the agent reported them.</p>
+<h3 id="56-self-correction-detection">5.6 Self-Correction Detection </h3>
+<p>The proxy scans each <code>response_text</code> for patterns that indicate the agent recognized and corrected a previous mistake. The following regular expression is applied to the response text (case-insensitive, multiline):</p>
+<pre data-role="codeBlock" data-info="" class="language-text"><code>/I made an error|let me correct|I was wrong|I apologize|I incorrectly/i
+</code></pre><p>If any pattern matches, <code>self_correction_count</code> on the session is incremented by 1. This counter accumulates across all requests in the session and is reported in the session object and the dashboard.</p>
+<h3 id="57-cost-computation">5.7 Cost Computation </h3>
+<p>Cost is computed for each request individually and accumulated on the session's <code>total_cost_usd</code> field.</p>
+<p><strong>Price table</strong> (per token; prices are indicative and should be verified against current vendor pricing pages before deployment):</p>
+<table>
+<thead>
+<tr>
+<th>Model</th>
+<th>Input (per token)</th>
+<th>Output (per token)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>gpt-4o</code></td>
+<td>$0.0000025</td>
+<td>$0.000010</td>
+</tr>
+<tr>
+<td><code>gpt-4o-mini</code></td>
+<td>$0.00000015</td>
+<td>$0.0000006</td>
+</tr>
+<tr>
+<td><code>gpt-4-turbo</code></td>
+<td>$0.000010</td>
+<td>$0.000030</td>
+</tr>
+<tr>
+<td><code>claude-opus-4</code></td>
+<td>$0.000015</td>
+<td>$0.000075</td>
+</tr>
+<tr>
+<td><code>claude-sonnet-4-5</code></td>
+<td>$0.000003</td>
+<td>$0.000015</td>
+</tr>
+<tr>
+<td><code>claude-haiku-4-5</code></td>
+<td>$0.0000008</td>
+<td>$0.000004</td>
+</tr>
+</tbody>
+</table>
+<p>Model ID matching is prefix-based: the model field from the request (e.g. <code>claude-sonnet-4-5-20251001</code>) is matched against the keys above using <code>startsWith</code>. The first match wins. If no model matches, <code>cost_usd</code> is <code>0</code>.</p>
+<p><strong>Per-request cost formula</strong>:</p>
+<pre data-role="codeBlock" data-info="" class="language-text"><code>cost_usd = (input_tokens × input_price_per_token)
+         + (output_tokens × output_price_per_token)
+</code></pre><p><strong>Session accumulation</strong>:</p>
+<pre data-role="codeBlock" data-info="" class="language-text"><code>session.total_cost_usd += event.cost_usd
+</code></pre><p>The session <code>total_cost_usd</code> is the sum of all per-request costs across the session's lifetime.</p>
+<h3 id="58-full-session-object">5.8 Full Session Object </h3>
+<p>The complete TypeScript interface for a session, with one comment per field explaining exactly how it is derived:</p>
+<pre data-role="codeBlock" data-info="typescript" class="language-typescript typescript"><code><span class="token keyword keyword-interface">interface</span> <span class="token class-name">Session</span> <span class="token punctuation">{</span>
+  <span class="token comment">// Unique session identifier.</span>
+  <span class="token comment">// Derived from: SHA-256(firstUserMessage + '\0' + developer + '\0' + timeWindow)[0..5]</span>
+  <span class="token comment">// OR from X-Anthropic-Session-Id header if present.</span>
+  id<span class="token operator">:</span> <span class="token builtin">string</span><span class="token punctuation">;</span>
+
+  <span class="token comment">// Developer identity stamped on the session at first request.</span>
+  <span class="token comment">// Source: `git config user.email` on proxy startup, fallback to os.hostname().</span>
+  developer<span class="token operator">:</span> <span class="token builtin">string</span><span class="token punctuation">;</span>
+
+  <span class="token comment">// Human-readable summary of the first user message.</span>
+  <span class="token comment">// Derived by: strip code blocks → strip file injection lines → trim → truncate to 60 chars.</span>
+  title<span class="token operator">:</span> <span class="token builtin">string</span><span class="token punctuation">;</span>
+
+  <span class="token comment">// Current session activity status.</span>
+  <span class="token comment">// NOT stored — computed at read time from (Date.now() - lastActivityAt):</span>
+  <span class="token comment">//   &lt; 10s  → 'running'</span>
+  <span class="token comment">//   10s–1m → 'waiting'</span>
+  <span class="token comment">//   1m–30m → 'finished'</span>
+  <span class="token comment">//   &gt; 30m  → 'archived'</span>
+  status<span class="token operator">:</span> <span class="token string">'running'</span> <span class="token operator">|</span> <span class="token string">'waiting'</span> <span class="token operator">|</span> <span class="token string">'finished'</span> <span class="token operator">|</span> <span class="token string">'archived'</span><span class="token punctuation">;</span>
+
+  <span class="token comment">// What the agent was doing at the time of the most recent request.</span>
+  <span class="token comment">// Derived from last_message_role / tool names in history / finish_reason (see §5.4).</span>
+  phase<span class="token operator">:</span> <span class="token string">'reading_context'</span> <span class="token operator">|</span> <span class="token string">'writing_code'</span> <span class="token operator">|</span> <span class="token string">'running_terminal'</span> <span class="token operator">|</span> <span class="token string">'calling_tool'</span> <span class="token operator">|</span> <span class="token string">'responding'</span> <span class="token operator">|</span> <span class="token string">'unknown'</span><span class="token punctuation">;</span>
+
+  <span class="token comment">// Unix timestamp (ms) of the very first request in this session.</span>
+  <span class="token comment">// Set once when the session is created; never updated.</span>
+  startedAt<span class="token operator">:</span> <span class="token builtin">number</span><span class="token punctuation">;</span>
+
+  <span class="token comment">// Unix timestamp (ms) of the most recent completed request.</span>
+  <span class="token comment">// Updated on every request completion.</span>
+  lastActivityAt<span class="token operator">:</span> <span class="token builtin">number</span><span class="token punctuation">;</span>
+
+  <span class="token comment">// Total elapsed time in milliseconds from first to most recent request.</span>
+  <span class="token comment">// Computed: lastActivityAt - startedAt.</span>
+  durationMs<span class="token operator">:</span> <span class="token builtin">number</span><span class="token punctuation">;</span>
+
+  <span class="token comment">// Normalized tool name derived from the User-Agent header.</span>
+  <span class="token comment">// Values: 'cursor' | 'claude-code' | 'codex' | 'windsurf' | raw User-Agent string.</span>
+  tool<span class="token operator">:</span> <span class="token builtin">string</span><span class="token punctuation">;</span>
+
+  <span class="token comment">// LLM model identifier from the most recent request's `model` field.</span>
+  <span class="token comment">// Updated on every request; reflects the model used in the last API call.</span>
+  model<span class="token operator">:</span> <span class="token builtin">string</span><span class="token punctuation">;</span>
+
+  <span class="token comment">// Cumulative input token count across all requests in the session.</span>
+  <span class="token comment">// Incremented by event.input_tokens on each request completion.</span>
+  totalInputTokens<span class="token operator">:</span> <span class="token builtin">number</span><span class="token punctuation">;</span>
+
+  <span class="token comment">// Cumulative output token count across all requests in the session.</span>
+  <span class="token comment">// Incremented by event.output_tokens on each request completion.</span>
+  totalOutputTokens<span class="token operator">:</span> <span class="token builtin">number</span><span class="token punctuation">;</span>
+
+  <span class="token comment">// Derived: totalInputTokens + totalOutputTokens.</span>
+  totalTokens<span class="token operator">:</span> <span class="token builtin">number</span><span class="token punctuation">;</span>
+
+  <span class="token comment">// Cumulative cost in USD across all requests.</span>
+  <span class="token comment">// Incremented by event.cost_usd = (input_tokens × price_in) + (output_tokens × price_out).</span>
+  totalCostUsd<span class="token operator">:</span> <span class="token builtin">number</span><span class="token punctuation">;</span>
+
+  <span class="token comment">// Deduplicated list of file paths touched by the agent during the session.</span>
+  <span class="token comment">// Populated by scanning tool_calls for read_file / write_file / edit_file / create_file.</span>
+  <span class="token comment">// Accumulated as a Set&lt;string&gt; across all requests; serialized to array on read.</span>
+  filesTouched<span class="token operator">:</span> <span class="token builtin">string</span><span class="token punctuation">[</span><span class="token punctuation">]</span><span class="token punctuation">;</span>
+
+  <span class="token comment">// Number of unique files touched (filesTouched.length).</span>
+  filesTouchedCount<span class="token operator">:</span> <span class="token builtin">number</span><span class="token punctuation">;</span>
+
+  <span class="token comment">// Count of responses matching the self-correction regex pattern.</span>
+  <span class="token comment">// Incremented when response_text matches /I made an error|let me correct|.../i.</span>
+  selfCorrectionCount<span class="token operator">:</span> <span class="token builtin">number</span><span class="token punctuation">;</span>
+
+  <span class="token comment">// Total number of completed API requests that belong to this session.</span>
+  requestCount<span class="token operator">:</span> <span class="token builtin">number</span><span class="token punctuation">;</span>
+
+  <span class="token comment">// finish_reason from the most recent response.</span>
+  <span class="token comment">// Values: 'stop' | 'tool_calls' | 'length' | null.</span>
+  <span class="token comment">// Normalized from Anthropic's 'end_turn' → 'stop', 'tool_use' → 'tool_calls'.</span>
+  lastFinishReason<span class="token operator">:</span> <span class="token builtin">string</span> <span class="token operator">|</span> <span class="token keyword keyword-null">null</span><span class="token punctuation">;</span>
+
+  <span class="token comment">// The full text of the most recent assistant response.</span>
+  <span class="token comment">// Replaced on every request; not accumulated.</span>
+  lastResponseText<span class="token operator">:</span> <span class="token builtin">string</span> <span class="token operator">|</span> <span class="token keyword keyword-null">null</span><span class="token punctuation">;</span>
+<span class="token punctuation">}</span>
+</code></pre><hr>
+<h2 id="6-local-storage">6. Local Storage </h2>
+<h3 id="61-log-file-location">6.1 Log File Location </h3>
+<p>All events are appended to a single JSONL file:</p>
+<pre data-role="codeBlock" data-info="" class="language-text"><code>~/.agent-monitor/traffic.jsonl
+</code></pre><p>On proxy startup, before the HTTP server begins listening, the proxy creates the directory <code>~/.agent-monitor/</code> if it does not already exist (<code>fs.mkdirSync(dir, { recursive: true })</code>). The file itself is created on the first write.</p>
+<p>The path is not currently configurable via environment variable, but the storage module should read <code>AGENT_MONITOR_LOG_PATH</code> as an override if set.</p>
+<h3 id="62-jsonl-format">6.2 JSONL Format </h3>
+<p>Each line is a single JSON object. Lines are separated by <code>\n</code>. No trailing comma. Never rewrite or truncate — append only.</p>
+<p>The exact schema of each line, with all fields:</p>
+<pre data-role="codeBlock" data-info="json" class="language-json json"><code><span class="token punctuation">{</span>
+  <span class="token property">"timestamp"</span><span class="token operator">:</span> <span class="token string">"2026-06-07T12:00:00.000Z"</span><span class="token punctuation">,</span>
+  <span class="token property">"developer"</span><span class="token operator">:</span> <span class="token string">"user@example.com"</span><span class="token punctuation">,</span>
+  <span class="token property">"session_id"</span><span class="token operator">:</span> <span class="token string">"a1b2c3"</span><span class="token punctuation">,</span>
+  <span class="token property">"session_title"</span><span class="token operator">:</span> <span class="token string">"Fix the login redirect bug"</span><span class="token punctuation">,</span>
+  <span class="token property">"request_id"</span><span class="token operator">:</span> <span class="token string">"req_01abc123def456"</span><span class="token punctuation">,</span>
+  <span class="token property">"tool"</span><span class="token operator">:</span> <span class="token string">"claude-code"</span><span class="token punctuation">,</span>
+  <span class="token property">"tool_version"</span><span class="token operator">:</span> <span class="token string">"1.2.3"</span><span class="token punctuation">,</span>
+  <span class="token property">"has_auth_header"</span><span class="token operator">:</span> <span class="token boolean">true</span><span class="token punctuation">,</span>
+  <span class="token property">"model"</span><span class="token operator">:</span> <span class="token string">"claude-sonnet-4-5-20251001"</span><span class="token punctuation">,</span>
+  <span class="token property">"temperature"</span><span class="token operator">:</span> <span class="token null keyword">null</span><span class="token punctuation">,</span>
+  <span class="token property">"max_tokens"</span><span class="token operator">:</span> <span class="token number">4096</span><span class="token punctuation">,</span>
+  <span class="token property">"stream"</span><span class="token operator">:</span> <span class="token boolean">true</span><span class="token punctuation">,</span>
+  <span class="token property">"message_count"</span><span class="token operator">:</span> <span class="token number">14</span><span class="token punctuation">,</span>
+  <span class="token property">"system_prompt"</span><span class="token operator">:</span> <span class="token string">"You are a helpful coding assistant..."</span><span class="token punctuation">,</span>
+  <span class="token property">"first_user_message"</span><span class="token operator">:</span> <span class="token string">"Fix the login redirect bug in src/auth/callback.ts"</span><span class="token punctuation">,</span>
+  <span class="token property">"last_message_role"</span><span class="token operator">:</span> <span class="token string">"user"</span><span class="token punctuation">,</span>
+  <span class="token property">"tool_call_count_in_history"</span><span class="token operator">:</span> <span class="token number">4</span><span class="token punctuation">,</span>
+  <span class="token property">"tool_result_count_in_history"</span><span class="token operator">:</span> <span class="token number">4</span><span class="token punctuation">,</span>
+  <span class="token property">"tool_names_in_history"</span><span class="token operator">:</span> <span class="token punctuation">[</span><span class="token string">"read_file"</span><span class="token punctuation">,</span> <span class="token string">"write_file"</span><span class="token punctuation">]</span><span class="token punctuation">,</span>
+  <span class="token property">"tool_arguments_in_history"</span><span class="token operator">:</span> <span class="token punctuation">[</span>
+    <span class="token string">"{\"path\": \"src/auth/callback.ts\"}"</span><span class="token punctuation">,</span>
+    <span class="token string">"{\"path\": \"src/auth/callback.ts\", \"content\": \"...\"}"</span>
+  <span class="token punctuation">]</span><span class="token punctuation">,</span>
+  <span class="token property">"available_tool_names"</span><span class="token operator">:</span> <span class="token punctuation">[</span><span class="token string">"read_file"</span><span class="token punctuation">,</span> <span class="token string">"write_file"</span><span class="token punctuation">,</span> <span class="token string">"run_terminal"</span><span class="token punctuation">,</span> <span class="token string">"create_file"</span><span class="token punctuation">]</span><span class="token punctuation">,</span>
+  <span class="token property">"response_text"</span><span class="token operator">:</span> <span class="token string">"I've updated the redirect logic in `callback.ts`..."</span><span class="token punctuation">,</span>
+  <span class="token property">"input_tokens"</span><span class="token operator">:</span> <span class="token number">3200</span><span class="token punctuation">,</span>
+  <span class="token property">"output_tokens"</span><span class="token operator">:</span> <span class="token number">420</span><span class="token punctuation">,</span>
+  <span class="token property">"total_tokens"</span><span class="token operator">:</span> <span class="token number">3620</span><span class="token punctuation">,</span>
+  <span class="token property">"finish_reason"</span><span class="token operator">:</span> <span class="token string">"stop"</span><span class="token punctuation">,</span>
+  <span class="token property">"response_tool_calls"</span><span class="token operator">:</span> <span class="token punctuation">[</span><span class="token punctuation">]</span><span class="token punctuation">,</span>
+  <span class="token property">"duration_ms"</span><span class="token operator">:</span> <span class="token number">4120</span><span class="token punctuation">,</span>
+  <span class="token property">"cost_usd"</span><span class="token operator">:</span> <span class="token number">0.01578</span><span class="token punctuation">,</span>
+  <span class="token property">"phase"</span><span class="token operator">:</span> <span class="token string">"responding"</span><span class="token punctuation">,</span>
+  <span class="token property">"files_touched"</span><span class="token operator">:</span> <span class="token punctuation">[</span><span class="token string">"src/auth/callback.ts"</span><span class="token punctuation">]</span><span class="token punctuation">,</span>
+  <span class="token property">"self_correction"</span><span class="token operator">:</span> <span class="token boolean">false</span>
+<span class="token punctuation">}</span>
+</code></pre><p><strong>Field notes</strong>:</p>
+<ul>
+<li><code>self_correction</code> — boolean indicating whether this specific response (not the cumulative session count) matched the self-correction pattern.</li>
+<li><code>tool_arguments_in_history</code> — raw JSON strings, not parsed objects, to avoid deeply nested structures in the JSONL line.</li>
+<li><code>system_prompt</code> — truncated to 500 characters to keep log lines manageable.</li>
+<li><code>response_text</code> — full text; not truncated in the log.</li>
+<li><code>response_tool_calls</code> — empty array when <code>finish_reason !== 'tool_calls'</code>.</li>
+</ul>
+<h3 id="63-what-triggers-a-write">6.3 What Triggers a Write </h3>
+<p>A JSONL line is written exactly once per completed request, in the <code>upstreamResponse.on('end')</code> handler, after all post-processing is complete. A write is triggered by:</p>
+<ol>
+<li><strong>A streaming request reaching <code>[DONE]</code></strong> (Anthropic <code>message_stop</code> or OpenAI <code>data: [DONE]</code> line).</li>
+<li><strong>A non-streaming request whose response body has been fully received</strong>.</li>
+</ol>
+<p>A write is never triggered by:</p>
+<ul>
+<li>Session status changes (status is computed on read, not stored).</li>
+<li>Heartbeat or intermediate updates (there are none — the proxy is passive).</li>
+<li>Partial or failed requests (if the upstream connection drops mid-stream, the line is not written).</li>
+</ul>
+<hr>
+<h2 id="7-component-2--central-monitor-server">7. Component 2 — Central Monitor Server </h2>
+<p>The central monitor server runs as a separate process from the proxy. It receives events from the proxy, maintains an in-memory aggregated view of all current sessions, and exposes that view as a REST API and SSE stream for the dashboard.</p>
+<h3 id="71-how-the-proxy-ships-events">7.1 How the Proxy Ships Events </h3>
+<p>After writing to JSONL, the proxy sends the raw event object to the monitor server via an HTTP POST:</p>
+<pre data-role="codeBlock" data-info="" class="language-text"><code>POST http://localhost:3000/ingest
+Content-Type: application/json
+
+&lt;raw event object — exact same JSON written to JSONL&gt;
+</code></pre><p>The POST is fire-and-forget. The proxy does not await the response. If the server is unreachable (connection refused, timeout, any network error), the error is silently swallowed. The proxy never retries and never blocks forwarding on the ingest call.</p>
+<p>The server URL defaults to <code>http://localhost:3000</code> and is read from the <code>MONITOR_SERVER_URL</code> environment variable.</p>
+<h3 id="72-session-aggregation">7.2 Session Aggregation </h3>
+<p>The server maintains a <code>Map&lt;string, Session&gt;</code> in memory. The session objects in this map correspond to the <code>Session</code> interface defined in §5.8.</p>
+<p><strong>On each ingest</strong>:</p>
+<ol>
+<li>Extract <code>session_id</code> from the incoming event.</li>
+<li>Look up the session in the map.</li>
+<li>If not found: create a new session from the event's fields. Insert into the map.</li>
+<li>If found: apply the event's fields to update the session:
+<ul>
+<li>Increment <code>totalInputTokens</code>, <code>totalOutputTokens</code>, <code>totalTokens</code>, <code>totalCostUsd</code>.</li>
+<li>Update <code>lastActivityAt</code>, <code>durationMs</code>.</li>
+<li>Update <code>model</code>, <code>tool</code>, <code>phase</code>, <code>lastFinishReason</code>, <code>lastResponseText</code>.</li>
+<li>Merge <code>files_touched</code> into the session's <code>filesTouched</code> Set.</li>
+<li>If <code>self_correction === true</code>, increment <code>selfCorrectionCount</code>.</li>
+<li>Increment <code>requestCount</code>.</li>
+</ul>
+</li>
+<li>Broadcast the updated session to all connected SSE clients (§7.4).</li>
+</ol>
+<p><strong>Session pruning</strong>:</p>
+<p>A background interval runs every 60 seconds. It iterates the session map and removes any session whose <code>lastActivityAt</code> is more than 24 hours ago. Pruned sessions remain in the JSONL file on disk; they are only removed from the in-memory map. The monitor server does not write to disk independently.</p>
+<h3 id="73-endpoints">7.3 Endpoints </h3>
+<p><strong>POST /ingest</strong></p>
+<p>Receives a raw event from the proxy. Updates the in-memory session map. Broadcasts to SSE subscribers.</p>
+<p>Request body: exact raw event object as defined in §6.2.</p>
+<p>Response:</p>
+<pre data-role="codeBlock" data-info="json" class="language-json json"><code><span class="token punctuation">{</span><span class="token property">"ok"</span><span class="token operator">:</span> <span class="token boolean">true</span><span class="token punctuation">}</span>
+</code></pre><p>Returns HTTP 200 on success. Returns HTTP 400 with <code>{"ok": false, "error": "..."}</code> if the body is not valid JSON or is missing the <code>session_id</code> field.</p>
+<hr>
+<p><strong>GET /sessions</strong></p>
+<p>Returns an array of all current sessions, sorted by <code>lastActivityAt</code> descending (most recent activity first).</p>
+<p>Response:</p>
+<pre data-role="codeBlock" data-info="json" class="language-json json"><code><span class="token punctuation">[</span>
+  <span class="token punctuation">{</span>
+    <span class="token property">"id"</span><span class="token operator">:</span> <span class="token string">"a1b2c3"</span><span class="token punctuation">,</span>
+    <span class="token property">"developer"</span><span class="token operator">:</span> <span class="token string">"user@example.com"</span><span class="token punctuation">,</span>
+    <span class="token property">"title"</span><span class="token operator">:</span> <span class="token string">"Fix the login redirect bug"</span><span class="token punctuation">,</span>
+    <span class="token property">"status"</span><span class="token operator">:</span> <span class="token string">"running"</span><span class="token punctuation">,</span>
+    <span class="token property">"phase"</span><span class="token operator">:</span> <span class="token string">"responding"</span><span class="token punctuation">,</span>
+    <span class="token property">"startedAt"</span><span class="token operator">:</span> <span class="token number">1717848000000</span><span class="token punctuation">,</span>
+    <span class="token property">"lastActivityAt"</span><span class="token operator">:</span> <span class="token number">1717848004120</span><span class="token punctuation">,</span>
+    <span class="token property">"durationMs"</span><span class="token operator">:</span> <span class="token number">4120</span><span class="token punctuation">,</span>
+    <span class="token property">"tool"</span><span class="token operator">:</span> <span class="token string">"claude-code"</span><span class="token punctuation">,</span>
+    <span class="token property">"model"</span><span class="token operator">:</span> <span class="token string">"claude-sonnet-4-5-20251001"</span><span class="token punctuation">,</span>
+    <span class="token property">"totalInputTokens"</span><span class="token operator">:</span> <span class="token number">3200</span><span class="token punctuation">,</span>
+    <span class="token property">"totalOutputTokens"</span><span class="token operator">:</span> <span class="token number">420</span><span class="token punctuation">,</span>
+    <span class="token property">"totalTokens"</span><span class="token operator">:</span> <span class="token number">3620</span><span class="token punctuation">,</span>
+    <span class="token property">"totalCostUsd"</span><span class="token operator">:</span> <span class="token number">0.01578</span><span class="token punctuation">,</span>
+    <span class="token property">"filesTouched"</span><span class="token operator">:</span> <span class="token punctuation">[</span><span class="token string">"src/auth/callback.ts"</span><span class="token punctuation">]</span><span class="token punctuation">,</span>
+    <span class="token property">"filesTouchedCount"</span><span class="token operator">:</span> <span class="token number">1</span><span class="token punctuation">,</span>
+    <span class="token property">"selfCorrectionCount"</span><span class="token operator">:</span> <span class="token number">0</span><span class="token punctuation">,</span>
+    <span class="token property">"requestCount"</span><span class="token operator">:</span> <span class="token number">1</span><span class="token punctuation">,</span>
+    <span class="token property">"lastFinishReason"</span><span class="token operator">:</span> <span class="token string">"stop"</span><span class="token punctuation">,</span>
+    <span class="token property">"lastResponseText"</span><span class="token operator">:</span> <span class="token string">"I've updated the redirect logic..."</span>
+  <span class="token punctuation">}</span>
+<span class="token punctuation">]</span>
+</code></pre><p>The <code>status</code> field is computed at serialization time from <code>lastActivityAt</code> per the rules in §5.3.</p>
+<hr>
+<p><strong>GET /sessions/:id</strong></p>
+<p>Returns a single session by ID, including the full <code>lastResponseText</code>. Returns HTTP 404 with <code>{"error": "Session not found"}</code> if the ID does not exist in the map.</p>
+<hr>
+<p><strong>GET /stats</strong></p>
+<p>Returns aggregate counts for the current session map.</p>
+<p>Response:</p>
+<pre data-role="codeBlock" data-info="json" class="language-json json"><code><span class="token punctuation">{</span>
+  <span class="token property">"counts_by_status"</span><span class="token operator">:</span> <span class="token punctuation">{</span>
+    <span class="token property">"running"</span><span class="token operator">:</span> <span class="token number">3</span><span class="token punctuation">,</span>
+    <span class="token property">"waiting"</span><span class="token operator">:</span> <span class="token number">1</span><span class="token punctuation">,</span>
+    <span class="token property">"finished"</span><span class="token operator">:</span> <span class="token number">5</span><span class="token punctuation">,</span>
+    <span class="token property">"archived"</span><span class="token operator">:</span> <span class="token number">12</span>
+  <span class="token punctuation">}</span><span class="token punctuation">,</span>
+  <span class="token property">"counts_by_tool"</span><span class="token operator">:</span> <span class="token punctuation">{</span>
+    <span class="token property">"claude-code"</span><span class="token operator">:</span> <span class="token number">8</span><span class="token punctuation">,</span>
+    <span class="token property">"cursor"</span><span class="token operator">:</span> <span class="token number">10</span><span class="token punctuation">,</span>
+    <span class="token property">"codex"</span><span class="token operator">:</span> <span class="token number">3</span>
+  <span class="token punctuation">}</span><span class="token punctuation">,</span>
+  <span class="token property">"total_sessions"</span><span class="token operator">:</span> <span class="token number">21</span><span class="token punctuation">,</span>
+  <span class="token property">"total_tokens"</span><span class="token operator">:</span> <span class="token number">4820340</span><span class="token punctuation">,</span>
+  <span class="token property">"total_cost_usd"</span><span class="token operator">:</span> <span class="token number">12.47</span>
+<span class="token punctuation">}</span>
+</code></pre><hr>
+<p><strong>GET /events</strong></p>
+<p>Server-Sent Events stream. The connection is kept open indefinitely. On each ingest that produces a session update, the server writes one event to all connected clients (§7.4).</p>
+<p>Response headers:</p>
+<pre data-role="codeBlock" data-info="" class="language-text"><code>Content-Type: text/event-stream
+Cache-Control: no-cache
+Connection: keep-alive
+</code></pre><p>The server sends a comment (<code>": ping\n\n"</code>) every 15 seconds to prevent proxy or firewall idle-connection teardown.</p>
+<h3 id="74-sse-format">7.4 SSE Format </h3>
+<p>Each event sent on the <code>/events</code> stream has the following format:</p>
+<pre data-role="codeBlock" data-info="" class="language-text"><code>event: session-update
+data: {"id":"a1b2c3","developer":"user@example.com","title":"Fix the login redirect bug","status":"running","phase":"responding","startedAt":1717848000000,"lastActivityAt":1717848004120,"durationMs":4120,"tool":"claude-code","model":"claude-sonnet-4-5-20251001","totalInputTokens":3200,"totalOutputTokens":420,"totalTokens":3620,"totalCostUsd":0.01578,"filesTouched":["src/auth/callback.ts"],"filesTouchedCount":1,"selfCorrectionCount":0,"requestCount":1,"lastFinishReason":"stop"}
+
+</code></pre><p>Note the blank line after <code>data:</code> — this is the SSE spec terminator. The <code>lastResponseText</code> field is omitted from SSE events to keep payload sizes manageable; it is available via <code>GET /sessions/:id</code>.</p>
+<hr>
+<h2 id="8-component-3--terminal-dashboard">8. Component 3 — Terminal Dashboard </h2>
+<h3 id="81-rendering-library">8.1 Rendering Library </h3>
+<p>The dashboard uses <a href="https://github.com/vadimdemedes/ink">ink</a> — the React renderer for terminals. Ink is chosen because:</p>
+<ul>
+<li><strong>Component model</strong>: the layout is decomposed into composable React components (<code>&lt;Header&gt;</code>, <code>&lt;StatusBar&gt;</code>, <code>&lt;SessionTable&gt;</code>, <code>&lt;Footer&gt;</code>), which is easier to maintain than imperative terminal manipulation.</li>
+<li><strong>Hooks for state</strong>: <code>useState</code> and <code>useEffect</code> allow the SSE connection and session state to be managed declaratively. The component re-renders only when state changes, without a full terminal clear.</li>
+<li><strong>Clean re-rendering</strong>: ink computes a diff between the previous and current render output and applies only the changed terminal lines. This eliminates the flicker common in polling-based terminal UIs.</li>
+<li><strong>Mature ecosystem</strong>: ink has TypeScript support, a <code>useInput</code> hook for keyboard handling, and the <code>&lt;Box&gt;</code> / <code>&lt;Text&gt;</code> layout primitives needed for the table.</li>
+</ul>
+<p>The dashboard connects to the SSE stream on <code>GET /events</code> at startup using the browser-compatible <code>EventSource</code> API or the Node.js <code>eventsource</code> package.</p>
+<h3 id="82-layout">8.2 Layout </h3>
+<p>The terminal window is divided into four horizontal bands, rendered top to bottom:</p>
+<pre data-role="codeBlock" data-info="" class="language-text"><code>┌────────────────────────────────────────────────────────────────────────┐
+│  COCKPIT COPILOT — AI Agent Sessions          [HH:MM:SS]               │  ← Header
+├──────────────┬──────────────┬───────────────┬───────────┬─────────────┤
+│  ● 3 RUNNING │  ⧗ 1 WAITING │  ✓ 5 FINISHED │ ▣ 12 ARCH │ 21 TOTAL   │  ← Status bar
+├──────────────┴──────────────┴───────────────┴───────────┴─────────────┤
+│  ID    TITLE                  TOOL         MODEL          STATUS        │
+│        DURATION     TOKENS    COST         FILES                        │  ← Session table
+│  a1b2  Fix login redirect...  claude-code  sonnet-4-5    ● running     │
+│        4s           3.6K      $0.02        1                            │
+│  c3d4  Optimize SQL N+1...    cursor       gpt-4o        ⧗ waiting     │
+│        2m 14s       18.2K     $0.18        7                            │
+├────────────────────────────────────────────────────────────────────────┤
+│  ↑/↓ Navigate   f Filter   s Sort   q Quit                             │  ← Footer
+└────────────────────────────────────────────────────────────────────────┘
+</code></pre><p><strong>Header row</strong>: application name on the left; a live clock (<code>HH:MM:SS</code>, updated every second via <code>setInterval</code>) on the right.</p>
+<p><strong>Status bar</strong>: five chips, one per status (<code>running</code>, <code>waiting</code>, <code>finished</code>, <code>archived</code>) plus a <code>TOTAL</code> chip. Each chip shows the status icon, the count, and the label. The counts are recomputed from the local session state array on every SSE update.</p>
+<p><strong>Session table</strong>: columns are defined as:</p>
+<table>
+<thead>
+<tr>
+<th>Column</th>
+<th>Width</th>
+<th>Source</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>ID</td>
+<td>4 chars</td>
+<td><code>session.id.slice(0, 4)</code></td>
+</tr>
+<tr>
+<td>TITLE</td>
+<td>28 chars</td>
+<td><code>session.title</code>, truncated with <code>...</code></td>
+</tr>
+<tr>
+<td>TOOL</td>
+<td>12 chars</td>
+<td><code>session.tool</code></td>
+</tr>
+<tr>
+<td>MODEL</td>
+<td>14 chars</td>
+<td>short model alias (e.g. <code>sonnet-4-5</code> from full ID)</td>
+</tr>
+<tr>
+<td>STATUS</td>
+<td>12 chars</td>
+<td>icon + label (§8.3)</td>
+</tr>
+<tr>
+<td>DURATION</td>
+<td>9 chars</td>
+<td>formatted from <code>session.durationMs</code></td>
+</tr>
+<tr>
+<td>TOKENS</td>
+<td>7 chars</td>
+<td><code>session.totalTokens</code> formatted (e.g. <code>3.6K</code>)</td>
+</tr>
+<tr>
+<td>COST</td>
+<td>7 chars</td>
+<td><code>$0.02</code> formatted from <code>session.totalCostUsd</code></td>
+</tr>
+<tr>
+<td>FILES</td>
+<td>5 chars</td>
+<td><code>session.filesTouchedCount</code></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Footer</strong>: keyboard shortcut hints, rendered in muted gray.</p>
+<h3 id="83-status-colors-and-icons">8.3 Status Colors and Icons </h3>
+<table>
+<thead>
+<tr>
+<th>Status</th>
+<th>Icon</th>
+<th>Color</th>
+<th>Label</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>running</code></td>
+<td><code>●</code></td>
+<td>cyan (<code>#4d9de0</code>)</td>
+<td><code>running</code></td>
+</tr>
+<tr>
+<td><code>waiting</code></td>
+<td><code>⧗</code></td>
+<td>yellow (<code>#e8a838</code>)</td>
+<td><code>waiting</code></td>
+</tr>
+<tr>
+<td><code>finished</code></td>
+<td><code>✓</code></td>
+<td>green (<code>#3fb950</code>)</td>
+<td><code>finished</code></td>
+</tr>
+<tr>
+<td><code>archived</code></td>
+<td><code>▣</code></td>
+<td>gray (<code>#6e7681</code>)</td>
+<td><code>archived</code></td>
+</tr>
+</tbody>
+</table>
+<p>The icon and color are applied together as a styled <code>&lt;Text&gt;</code> span. Status that is stale (status is <code>running</code> but <code>lastActivityAt</code> is more than 60 seconds ago) appends <code>(stale)</code> in the same color with reduced brightness.</p>
+<h3 id="84-live-updates">8.4 Live Updates </h3>
+<p>On startup, the dashboard:</p>
+<ol>
+<li>Makes a <code>GET /sessions</code> request to populate initial state.</li>
+<li>Opens a persistent <code>EventSource</code> connection to <code>GET /events</code>.</li>
+</ol>
+<p>On each <code>session-update</code> SSE event:</p>
+<ol>
+<li>Parse the JSON payload.</li>
+<li>Look up the session by ID in local <code>sessions</code> state (a <code>Map&lt;string, Session&gt;</code>).</li>
+<li>If found: replace the existing entry with the updated session object.</li>
+<li>If not found: add the new session to the map.</li>
+<li>Call <code>setSessions(new Map(sessions))</code> to trigger a React re-render.</li>
+</ol>
+<p>The dashboard does not poll <code>GET /sessions</code> after initial load — all updates come from the SSE stream. If the SSE connection drops (network error, server restart), the dashboard displays a <code>reconnecting...</code> indicator in the header and attempts to reconnect with exponential backoff (1s, 2s, 4s, 8s, max 30s).</p>
+<h3 id="85-keyboard-controls">8.5 Keyboard Controls </h3>
+<p>Keyboard input is handled via ink's <code>useInput</code> hook.</p>
+<table>
+<thead>
+<tr>
+<th>Key</th>
+<th>Action</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>↑</code></td>
+<td>Move cursor up one row in the session table</td>
+</tr>
+<tr>
+<td><code>↓</code></td>
+<td>Move cursor down one row in the session table</td>
+</tr>
+<tr>
+<td><code>f</code></td>
+<td>Cycle status filter: <code>all</code> → <code>running</code> → <code>waiting</code> → <code>finished</code> → <code>archived</code> → <code>all</code></td>
+</tr>
+<tr>
+<td><code>s</code></td>
+<td>Toggle sort: default (status priority then duration desc) ↔ duration descending only</td>
+</tr>
+<tr>
+<td><code>q</code></td>
+<td>Exit the dashboard process</td>
+</tr>
+</tbody>
+</table>
+<p>The selected row is highlighted with a background color (<code>#1c2d40</code>).</p>
+<p><strong>Default sort order</strong>: sessions sort by status priority first, then by duration descending within each priority group:</p>
+<pre data-role="codeBlock" data-info="" class="language-text"><code>Priority 0: running   (longest running first)
+Priority 1: waiting
+Priority 2: finished
+Priority 3: archived
+</code></pre><p><strong>Filter</strong>: when a filter is active, only sessions with the matching status are shown. The status bar counts always reflect the unfiltered totals.</p>
+<hr>
+<h2 id="9-developer-setup">9. Developer Setup </h2>
+<h3 id="91-step-by-step-from-zero">9.1 Step-by-Step From Zero </h3>
+<p><strong>Prerequisites</strong></p>
+<ul>
+<li>Node.js 20 or later</li>
+<li>npm 10 or later</li>
+<li>git (for developer identity resolution)</li>
+<li>One or more of: Cursor, Claude Code, Codex CLI</li>
+</ul>
+<p><strong>Step 1 — Clone the repository and install dependencies</strong></p>
+<pre data-role="codeBlock" data-info="bash" class="language-bash bash"><code><span class="token function">git</span> clone <span class="token operator">&lt;</span>repository-url<span class="token operator">&gt;</span>
+<span class="token builtin class-name">cd</span> CockpitCopilot
+<span class="token function">npm</span> <span class="token function">install</span>
+</code></pre><p>This installs all Node.js dependencies declared in <code>package.json</code>.</p>
+<p><strong>Step 2 — Start the proxy</strong></p>
+<p>Open a dedicated terminal:</p>
+<pre data-role="codeBlock" data-info="bash" class="language-bash bash"><code><span class="token function">npm</span> run proxy
+</code></pre><p>The proxy starts listening on <code>http://localhost:8080</code>. It prints the developer identity it resolved and the port it is listening on.</p>
+<p><strong>Step 3 — Start the monitor server</strong></p>
+<p>Open a second terminal:</p>
+<pre data-role="codeBlock" data-info="bash" class="language-bash bash"><code><span class="token function">npm</span> run server
+</code></pre><p>The monitor server starts listening on <code>http://localhost:3000</code>. It is now ready to receive events from the proxy.</p>
+<p><strong>Step 4 — Configure agent tools to use the proxy</strong></p>
+<p>Add the following two lines to <code>~/.zshrc</code> (zsh) or <code>~/.bashrc</code> (bash):</p>
+<pre data-role="codeBlock" data-info="bash" class="language-bash bash"><code><span class="token builtin class-name">export</span> <span class="token assign-left variable">OPENAI_BASE_URL</span><span class="token operator">=</span>http://localhost:8080
+<span class="token builtin class-name">export</span> <span class="token assign-left variable">ANTHROPIC_BASE_URL</span><span class="token operator">=</span>http://localhost:8080
+</code></pre><p>Both variables must be set. <code>OPENAI_BASE_URL</code> covers Cursor and Codex CLI. <code>ANTHROPIC_BASE_URL</code> covers Claude Code.</p>
+<p><strong>Step 5 — Reload the shell</strong></p>
+<pre data-role="codeBlock" data-info="bash" class="language-bash bash"><code><span class="token builtin class-name">source</span> ~/.zshrc
+<span class="token comment"># or</span>
+<span class="token builtin class-name">source</span> ~/.bashrc
+</code></pre><p>Any new terminal opened after this step will automatically inherit the proxy configuration. Existing terminals must source the file or be reopened.</p>
+<p><strong>Step 6 — Open the dashboard</strong></p>
+<p>Open a third terminal:</p>
+<pre data-role="codeBlock" data-info="bash" class="language-bash bash"><code><span class="token function">npm</span> run dashboard
+</code></pre><p>The dashboard connects to the monitor server's SSE stream and renders the live session table.</p>
+<p><strong>Step 7 — Use Cursor or Claude Code normally</strong></p>
+<p>Open Cursor or start a Claude Code session. As soon as the agent sends its first LLM API request, a session appears in the dashboard automatically. No further setup is required.</p>
+<h3 id="92-auto-start-on-macos-launchd">9.2 Auto-Start on macOS (launchd) </h3>
+<p>To start the proxy and monitor server automatically on login, create two launchd agent plists.</p>
+<p><strong>Proxy plist</strong> — save as <code>~/Library/LaunchAgents/com.agent-monitor.proxy.plist</code>:</p>
+<pre data-role="codeBlock" data-info="xml" class="language-xml xml"><code><span class="token prolog">&lt;?xml version="1.0" encoding="UTF-8"?&gt;</span>
+<span class="token doctype"><span class="token punctuation">&lt;!</span><span class="token doctype-tag">DOCTYPE</span> <span class="token name">plist</span> <span class="token name">PUBLIC</span> <span class="token string">"-//Apple//DTD PLIST 1.0//EN"</span>
+  <span class="token string">"http://www.apple.com/DTDs/PropertyList-1.0.dtd"</span><span class="token punctuation">&gt;</span></span>
+<span class="token tag"><span class="token tag"><span class="token punctuation">&lt;</span>plist</span> <span class="token attr-name">version</span><span class="token attr-value"><span class="token punctuation attr-equals">=</span><span class="token punctuation">"</span>1.0<span class="token punctuation">"</span></span><span class="token punctuation">&gt;</span></span>
+<span class="token tag"><span class="token tag"><span class="token punctuation">&lt;</span>dict</span><span class="token punctuation">&gt;</span></span>
+    <span class="token tag"><span class="token tag"><span class="token punctuation">&lt;</span>key</span><span class="token punctuation">&gt;</span></span>Label<span class="token tag"><span class="token tag"><span class="token punctuation">&lt;/</span>key</span><span class="token punctuation">&gt;</span></span>
+    <span class="token tag"><span class="token tag"><span class="token punctuation">&lt;</span>string</span><span class="token punctuation">&gt;</span></span>com.agent-monitor.proxy<span class="token tag"><span class="token tag"><span class="token punctuation">&lt;/</span>string</span><span class="token punctuation">&gt;</span></span>
+    <span class="token tag"><span class="token tag"><span class="token punctuation">&lt;</span>key</span><span class="token punctuation">&gt;</span></span>ProgramArguments<span class="token tag"><span class="token tag"><span class="token punctuation">&lt;/</span>key</span><span class="token punctuation">&gt;</span></span>
+    <span class="token tag"><span class="token tag"><span class="token punctuation">&lt;</span>array</span><span class="token punctuation">&gt;</span></span>
+        <span class="token tag"><span class="token tag"><span class="token punctuation">&lt;</span>string</span><span class="token punctuation">&gt;</span></span>/usr/local/bin/node<span class="token tag"><span class="token tag"><span class="token punctuation">&lt;/</span>string</span><span class="token punctuation">&gt;</span></span>
+        <span class="token tag"><span class="token tag"><span class="token punctuation">&lt;</span>string</span><span class="token punctuation">&gt;</span></span>/Users/YOUR_USERNAME/CockpitCopilot/dist/proxy.js<span class="token tag"><span class="token tag"><span class="token punctuation">&lt;/</span>string</span><span class="token punctuation">&gt;</span></span>
+    <span class="token tag"><span class="token tag"><span class="token punctuation">&lt;/</span>array</span><span class="token punctuation">&gt;</span></span>
+    <span class="token tag"><span class="token tag"><span class="token punctuation">&lt;</span>key</span><span class="token punctuation">&gt;</span></span>EnvironmentVariables<span class="token tag"><span class="token tag"><span class="token punctuation">&lt;/</span>key</span><span class="token punctuation">&gt;</span></span>
+    <span class="token tag"><span class="token tag"><span class="token punctuation">&lt;</span>dict</span><span class="token punctuation">&gt;</span></span>
+        <span class="token tag"><span class="token tag"><span class="token punctuation">&lt;</span>key</span><span class="token punctuation">&gt;</span></span>PROXY_PORT<span class="token tag"><span class="token tag"><span class="token punctuation">&lt;/</span>key</span><span class="token punctuation">&gt;</span></span>
+        <span class="token tag"><span class="token tag"><span class="token punctuation">&lt;</span>string</span><span class="token punctuation">&gt;</span></span>8080<span class="token tag"><span class="token tag"><span class="token punctuation">&lt;/</span>string</span><span class="token punctuation">&gt;</span></span>
+        <span class="token tag"><span class="token tag"><span class="token punctuation">&lt;</span>key</span><span class="token punctuation">&gt;</span></span>MONITOR_SERVER_URL<span class="token tag"><span class="token tag"><span class="token punctuation">&lt;/</span>key</span><span class="token punctuation">&gt;</span></span>
+        <span class="token tag"><span class="token tag"><span class="token punctuation">&lt;</span>string</span><span class="token punctuation">&gt;</span></span>http://localhost:3000<span class="token tag"><span class="token tag"><span class="token punctuation">&lt;/</span>string</span><span class="token punctuation">&gt;</span></span>
+    <span class="token tag"><span class="token tag"><span class="token punctuation">&lt;/</span>dict</span><span class="token punctuation">&gt;</span></span>
+    <span class="token tag"><span class="token tag"><span class="token punctuation">&lt;</span>key</span><span class="token punctuation">&gt;</span></span>RunAtLoad<span class="token tag"><span class="token tag"><span class="token punctuation">&lt;/</span>key</span><span class="token punctuation">&gt;</span></span>
+    <span class="token tag"><span class="token tag"><span class="token punctuation">&lt;</span>true</span><span class="token punctuation">/&gt;</span></span>
+    <span class="token tag"><span class="token tag"><span class="token punctuation">&lt;</span>key</span><span class="token punctuation">&gt;</span></span>KeepAlive<span class="token tag"><span class="token tag"><span class="token punctuation">&lt;/</span>key</span><span class="token punctuation">&gt;</span></span>
+    <span class="token tag"><span class="token tag"><span class="token punctuation">&lt;</span>true</span><span class="token punctuation">/&gt;</span></span>
+    <span class="token tag"><span class="token tag"><span class="token punctuation">&lt;</span>key</span><span class="token punctuation">&gt;</span></span>StandardOutPath<span class="token tag"><span class="token tag"><span class="token punctuation">&lt;/</span>key</span><span class="token punctuation">&gt;</span></span>
+    <span class="token tag"><span class="token tag"><span class="token punctuation">&lt;</span>string</span><span class="token punctuation">&gt;</span></span>/tmp/agent-monitor-proxy.log<span class="token tag"><span class="token tag"><span class="token punctuation">&lt;/</span>string</span><span class="token punctuation">&gt;</span></span>
+    <span class="token tag"><span class="token tag"><span class="token punctuation">&lt;</span>key</span><span class="token punctuation">&gt;</span></span>StandardErrorPath<span class="token tag"><span class="token tag"><span class="token punctuation">&lt;/</span>key</span><span class="token punctuation">&gt;</span></span>
+    <span class="token tag"><span class="token tag"><span class="token punctuation">&lt;</span>string</span><span class="token punctuation">&gt;</span></span>/tmp/agent-monitor-proxy.error.log<span class="token tag"><span class="token tag"><span class="token punctuation">&lt;/</span>string</span><span class="token punctuation">&gt;</span></span>
+    <span class="token tag"><span class="token tag"><span class="token punctuation">&lt;</span>key</span><span class="token punctuation">&gt;</span></span>WorkingDirectory<span class="token tag"><span class="token tag"><span class="token punctuation">&lt;/</span>key</span><span class="token punctuation">&gt;</span></span>
+    <span class="token tag"><span class="token tag"><span class="token punctuation">&lt;</span>string</span><span class="token punctuation">&gt;</span></span>/Users/YOUR_USERNAME/CockpitCopilot<span class="token tag"><span class="token tag"><span class="token punctuation">&lt;/</span>string</span><span class="token punctuation">&gt;</span></span>
+<span class="token tag"><span class="token tag"><span class="token punctuation">&lt;/</span>dict</span><span class="token punctuation">&gt;</span></span>
+<span class="token tag"><span class="token tag"><span class="token punctuation">&lt;/</span>plist</span><span class="token punctuation">&gt;</span></span>
+</code></pre><p><strong>Monitor server plist</strong> — save as <code>~/Library/LaunchAgents/com.agent-monitor.server.plist</code>:</p>
+<pre data-role="codeBlock" data-info="xml" class="language-xml xml"><code><span class="token prolog">&lt;?xml version="1.0" encoding="UTF-8"?&gt;</span>
+<span class="token doctype"><span class="token punctuation">&lt;!</span><span class="token doctype-tag">DOCTYPE</span> <span class="token name">plist</span> <span class="token name">PUBLIC</span> <span class="token string">"-//Apple//DTD PLIST 1.0//EN"</span>
+  <span class="token string">"http://www.apple.com/DTDs/PropertyList-1.0.dtd"</span><span class="token punctuation">&gt;</span></span>
+<span class="token tag"><span class="token tag"><span class="token punctuation">&lt;</span>plist</span> <span class="token attr-name">version</span><span class="token attr-value"><span class="token punctuation attr-equals">=</span><span class="token punctuation">"</span>1.0<span class="token punctuation">"</span></span><span class="token punctuation">&gt;</span></span>
+<span class="token tag"><span class="token tag"><span class="token punctuation">&lt;</span>dict</span><span class="token punctuation">&gt;</span></span>
+    <span class="token tag"><span class="token tag"><span class="token punctuation">&lt;</span>key</span><span class="token punctuation">&gt;</span></span>Label<span class="token tag"><span class="token tag"><span class="token punctuation">&lt;/</span>key</span><span class="token punctuation">&gt;</span></span>
+    <span class="token tag"><span class="token tag"><span class="token punctuation">&lt;</span>string</span><span class="token punctuation">&gt;</span></span>com.agent-monitor.server<span class="token tag"><span class="token tag"><span class="token punctuation">&lt;/</span>string</span><span class="token punctuation">&gt;</span></span>
+    <span class="token tag"><span class="token tag"><span class="token punctuation">&lt;</span>key</span><span class="token punctuation">&gt;</span></span>ProgramArguments<span class="token tag"><span class="token tag"><span class="token punctuation">&lt;/</span>key</span><span class="token punctuation">&gt;</span></span>
+    <span class="token tag"><span class="token tag"><span class="token punctuation">&lt;</span>array</span><span class="token punctuation">&gt;</span></span>
+        <span class="token tag"><span class="token tag"><span class="token punctuation">&lt;</span>string</span><span class="token punctuation">&gt;</span></span>/usr/local/bin/node<span class="token tag"><span class="token tag"><span class="token punctuation">&lt;/</span>string</span><span class="token punctuation">&gt;</span></span>
+        <span class="token tag"><span class="token tag"><span class="token punctuation">&lt;</span>string</span><span class="token punctuation">&gt;</span></span>/Users/YOUR_USERNAME/CockpitCopilot/dist/server.js<span class="token tag"><span class="token tag"><span class="token punctuation">&lt;/</span>string</span><span class="token punctuation">&gt;</span></span>
+    <span class="token tag"><span class="token tag"><span class="token punctuation">&lt;/</span>array</span><span class="token punctuation">&gt;</span></span>
+    <span class="token tag"><span class="token tag"><span class="token punctuation">&lt;</span>key</span><span class="token punctuation">&gt;</span></span>EnvironmentVariables<span class="token tag"><span class="token tag"><span class="token punctuation">&lt;/</span>key</span><span class="token punctuation">&gt;</span></span>
+    <span class="token tag"><span class="token tag"><span class="token punctuation">&lt;</span>dict</span><span class="token punctuation">&gt;</span></span>
+        <span class="token tag"><span class="token tag"><span class="token punctuation">&lt;</span>key</span><span class="token punctuation">&gt;</span></span>MONITOR_PORT<span class="token tag"><span class="token tag"><span class="token punctuation">&lt;/</span>key</span><span class="token punctuation">&gt;</span></span>
+        <span class="token tag"><span class="token tag"><span class="token punctuation">&lt;</span>string</span><span class="token punctuation">&gt;</span></span>3000<span class="token tag"><span class="token tag"><span class="token punctuation">&lt;/</span>string</span><span class="token punctuation">&gt;</span></span>
+    <span class="token tag"><span class="token tag"><span class="token punctuation">&lt;/</span>dict</span><span class="token punctuation">&gt;</span></span>
+    <span class="token tag"><span class="token tag"><span class="token punctuation">&lt;</span>key</span><span class="token punctuation">&gt;</span></span>RunAtLoad<span class="token tag"><span class="token tag"><span class="token punctuation">&lt;/</span>key</span><span class="token punctuation">&gt;</span></span>
+    <span class="token tag"><span class="token tag"><span class="token punctuation">&lt;</span>true</span><span class="token punctuation">/&gt;</span></span>
+    <span class="token tag"><span class="token tag"><span class="token punctuation">&lt;</span>key</span><span class="token punctuation">&gt;</span></span>KeepAlive<span class="token tag"><span class="token tag"><span class="token punctuation">&lt;/</span>key</span><span class="token punctuation">&gt;</span></span>
+    <span class="token tag"><span class="token tag"><span class="token punctuation">&lt;</span>true</span><span class="token punctuation">/&gt;</span></span>
+    <span class="token tag"><span class="token tag"><span class="token punctuation">&lt;</span>key</span><span class="token punctuation">&gt;</span></span>StandardOutPath<span class="token tag"><span class="token tag"><span class="token punctuation">&lt;/</span>key</span><span class="token punctuation">&gt;</span></span>
+    <span class="token tag"><span class="token tag"><span class="token punctuation">&lt;</span>string</span><span class="token punctuation">&gt;</span></span>/tmp/agent-monitor-server.log<span class="token tag"><span class="token tag"><span class="token punctuation">&lt;/</span>string</span><span class="token punctuation">&gt;</span></span>
+    <span class="token tag"><span class="token tag"><span class="token punctuation">&lt;</span>key</span><span class="token punctuation">&gt;</span></span>StandardErrorPath<span class="token tag"><span class="token tag"><span class="token punctuation">&lt;/</span>key</span><span class="token punctuation">&gt;</span></span>
+    <span class="token tag"><span class="token tag"><span class="token punctuation">&lt;</span>string</span><span class="token punctuation">&gt;</span></span>/tmp/agent-monitor-server.error.log<span class="token tag"><span class="token tag"><span class="token punctuation">&lt;/</span>string</span><span class="token punctuation">&gt;</span></span>
+    <span class="token tag"><span class="token tag"><span class="token punctuation">&lt;</span>key</span><span class="token punctuation">&gt;</span></span>WorkingDirectory<span class="token tag"><span class="token tag"><span class="token punctuation">&lt;/</span>key</span><span class="token punctuation">&gt;</span></span>
+    <span class="token tag"><span class="token tag"><span class="token punctuation">&lt;</span>string</span><span class="token punctuation">&gt;</span></span>/Users/YOUR_USERNAME/CockpitCopilot<span class="token tag"><span class="token tag"><span class="token punctuation">&lt;/</span>string</span><span class="token punctuation">&gt;</span></span>
+<span class="token tag"><span class="token tag"><span class="token punctuation">&lt;/</span>dict</span><span class="token punctuation">&gt;</span></span>
+<span class="token tag"><span class="token tag"><span class="token punctuation">&lt;/</span>plist</span><span class="token punctuation">&gt;</span></span>
+</code></pre><p>Replace <code>/Users/YOUR_USERNAME/CockpitCopilot</code> with the actual repository path. The <code>dist/</code> directory is the TypeScript compiler output — run <code>npm run build</code> before loading the plists.</p>
+<p><strong>Load and start</strong>:</p>
+<pre data-role="codeBlock" data-info="bash" class="language-bash bash"><code>launchctl load ~/Library/LaunchAgents/com.agent-monitor.proxy.plist
+launchctl load ~/Library/LaunchAgents/com.agent-monitor.server.plist
+</code></pre><p><strong>Verify</strong>:</p>
+<pre data-role="codeBlock" data-info="bash" class="language-bash bash"><code>launchctl list <span class="token operator">|</span> <span class="token function">grep</span> agent-monitor
+</code></pre><p><strong>Unload</strong> (to stop auto-start):</p>
+<pre data-role="codeBlock" data-info="bash" class="language-bash bash"><code>launchctl unload ~/Library/LaunchAgents/com.agent-monitor.proxy.plist
+launchctl unload ~/Library/LaunchAgents/com.agent-monitor.server.plist
+</code></pre><h3 id="93-auto-start-on-linux-systemd-user-services">9.3 Auto-Start on Linux (systemd user services) </h3>
+<p><strong>Proxy service</strong> — save as <code>~/.config/systemd/user/agent-monitor-proxy.service</code>:</p>
+<pre data-role="codeBlock" data-info="ini" class="language-ini ini"><code><span class="token section"><span class="token punctuation">[</span><span class="token section-name selector">Unit</span><span class="token punctuation">]</span></span>
+<span class="token key attr-name">Description</span><span class="token punctuation">=</span><span class="token value attr-value">Agent Monitor Proxy</span>
+<span class="token key attr-name">After</span><span class="token punctuation">=</span><span class="token value attr-value">network.target</span>
+
+<span class="token section"><span class="token punctuation">[</span><span class="token section-name selector">Service</span><span class="token punctuation">]</span></span>
+<span class="token key attr-name">Type</span><span class="token punctuation">=</span><span class="token value attr-value">simple</span>
+<span class="token key attr-name">ExecStart</span><span class="token punctuation">=</span><span class="token value attr-value">/usr/bin/node /home/YOUR_USERNAME/CockpitCopilot/dist/proxy.js</span>
+<span class="token key attr-name">Environment</span><span class="token punctuation">=</span><span class="token value attr-value">PROXY_PORT=8080</span>
+<span class="token key attr-name">Environment</span><span class="token punctuation">=</span><span class="token value attr-value">MONITOR_SERVER_URL=http://localhost:3000</span>
+<span class="token key attr-name">WorkingDirectory</span><span class="token punctuation">=</span><span class="token value attr-value">/home/YOUR_USERNAME/CockpitCopilot</span>
+<span class="token key attr-name">Restart</span><span class="token punctuation">=</span><span class="token value attr-value">on-failure</span>
+<span class="token key attr-name">RestartSec</span><span class="token punctuation">=</span><span class="token value attr-value">5s</span>
+<span class="token key attr-name">StandardOutput</span><span class="token punctuation">=</span><span class="token value attr-value">journal</span>
+<span class="token key attr-name">StandardError</span><span class="token punctuation">=</span><span class="token value attr-value">journal</span>
+
+<span class="token section"><span class="token punctuation">[</span><span class="token section-name selector">Install</span><span class="token punctuation">]</span></span>
+<span class="token key attr-name">WantedBy</span><span class="token punctuation">=</span><span class="token value attr-value">default.target</span>
+</code></pre><p><strong>Monitor server service</strong> — save as <code>~/.config/systemd/user/agent-monitor-server.service</code>:</p>
+<pre data-role="codeBlock" data-info="ini" class="language-ini ini"><code><span class="token section"><span class="token punctuation">[</span><span class="token section-name selector">Unit</span><span class="token punctuation">]</span></span>
+<span class="token key attr-name">Description</span><span class="token punctuation">=</span><span class="token value attr-value">Agent Monitor Server</span>
+<span class="token key attr-name">After</span><span class="token punctuation">=</span><span class="token value attr-value">network.target</span>
+
+<span class="token section"><span class="token punctuation">[</span><span class="token section-name selector">Service</span><span class="token punctuation">]</span></span>
+<span class="token key attr-name">Type</span><span class="token punctuation">=</span><span class="token value attr-value">simple</span>
+<span class="token key attr-name">ExecStart</span><span class="token punctuation">=</span><span class="token value attr-value">/usr/bin/node /home/YOUR_USERNAME/CockpitCopilot/dist/server.js</span>
+<span class="token key attr-name">Environment</span><span class="token punctuation">=</span><span class="token value attr-value">MONITOR_PORT=3000</span>
+<span class="token key attr-name">WorkingDirectory</span><span class="token punctuation">=</span><span class="token value attr-value">/home/YOUR_USERNAME/CockpitCopilot</span>
+<span class="token key attr-name">Restart</span><span class="token punctuation">=</span><span class="token value attr-value">on-failure</span>
+<span class="token key attr-name">RestartSec</span><span class="token punctuation">=</span><span class="token value attr-value">5s</span>
+<span class="token key attr-name">StandardOutput</span><span class="token punctuation">=</span><span class="token value attr-value">journal</span>
+<span class="token key attr-name">StandardError</span><span class="token punctuation">=</span><span class="token value attr-value">journal</span>
+
+<span class="token section"><span class="token punctuation">[</span><span class="token section-name selector">Install</span><span class="token punctuation">]</span></span>
+<span class="token key attr-name">WantedBy</span><span class="token punctuation">=</span><span class="token value attr-value">default.target</span>
+</code></pre><p>Replace <code>/home/YOUR_USERNAME/CockpitCopilot</code> with the actual repository path.</p>
+<p><strong>Enable and start</strong>:</p>
+<pre data-role="codeBlock" data-info="bash" class="language-bash bash"><code>systemctl <span class="token parameter variable">--user</span> daemon-reload
+systemctl <span class="token parameter variable">--user</span> <span class="token builtin class-name">enable</span> agent-monitor-proxy agent-monitor-server
+systemctl <span class="token parameter variable">--user</span> start agent-monitor-proxy agent-monitor-server
+</code></pre><p><strong>Enable linger</strong> (so services start without an active login session):</p>
+<pre data-role="codeBlock" data-info="bash" class="language-bash bash"><code>loginctl enable-linger <span class="token environment constant">$USER</span>
+</code></pre><p><strong>Check status</strong>:</p>
+<pre data-role="codeBlock" data-info="bash" class="language-bash bash"><code>systemctl <span class="token parameter variable">--user</span> status agent-monitor-proxy
+systemctl <span class="token parameter variable">--user</span> status agent-monitor-server
+</code></pre><p><strong>View logs</strong>:</p>
+<pre data-role="codeBlock" data-info="bash" class="language-bash bash"><code>journalctl <span class="token parameter variable">--user</span> <span class="token parameter variable">-u</span> agent-monitor-proxy <span class="token parameter variable">-f</span>
+journalctl <span class="token parameter variable">--user</span> <span class="token parameter variable">-u</span> agent-monitor-server <span class="token parameter variable">-f</span>
+</code></pre><hr>
+<h2 id="10-tool-compatibility">10. Tool Compatibility </h2>
+<h3 id="cursor">Cursor </h3>
+<table>
+<thead>
+<tr>
+<th>Property</th>
+<th>Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Works</td>
+<td>Yes</td>
+</tr>
+<tr>
+<td>Env var</td>
+<td><code>OPENAI_BASE_URL=http://localhost:8080</code></td>
+</tr>
+<tr>
+<td>API format</td>
+<td>OpenAI (<code>/v1/chat/completions</code>)</td>
+</tr>
+<tr>
+<td>User-Agent</td>
+<td><code>cursor/&lt;version&gt;</code> (e.g. <code>cursor/0.43.5</code>)</td>
+</tr>
+<tr>
+<td>Notes</td>
+<td>Cursor's chat, composer, and inline edit features all route through the same OpenAI-compatible endpoint. The proxy cannot distinguish which Cursor feature originated a request (see §11).</td>
+</tr>
+</tbody>
+</table>
+<h3 id="claude-code">Claude Code </h3>
+<table>
+<thead>
+<tr>
+<th>Property</th>
+<th>Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Works</td>
+<td>Yes</td>
+</tr>
+<tr>
+<td>Env var</td>
+<td><code>ANTHROPIC_BASE_URL=http://localhost:8080</code></td>
+</tr>
+<tr>
+<td>API format</td>
+<td>Anthropic (<code>/v1/messages</code>)</td>
+</tr>
+<tr>
+<td>User-Agent</td>
+<td><code>claude-code/&lt;version&gt;</code> (e.g. <code>claude-code/1.2.3</code>)</td>
+</tr>
+<tr>
+<td>Notes</td>
+<td>Claude Code is the Anthropic CLI for Claude. It sends requests in the Anthropic messages format with SSE streaming. Tool use (<code>computer_use</code>, <code>bash</code>, <code>text_editor</code>) is visible in <code>available_tool_names</code>.</td>
+</tr>
+</tbody>
+</table>
+<h3 id="codex-cli">Codex CLI </h3>
+<table>
+<thead>
+<tr>
+<th>Property</th>
+<th>Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Works</td>
+<td>Yes</td>
+</tr>
+<tr>
+<td>Env var</td>
+<td><code>OPENAI_BASE_URL=http://localhost:8080</code></td>
+</tr>
+<tr>
+<td>API format</td>
+<td>OpenAI (<code>/v1/chat/completions</code>)</td>
+</tr>
+<tr>
+<td>User-Agent</td>
+<td><code>openai-node/&lt;version&gt;</code> (the Codex CLI uses the official OpenAI Node.js SDK)</td>
+</tr>
+<tr>
+<td>Notes</td>
+<td>Codex CLI is the OpenAI CLI tool. It uses the same OpenAI SDK as other Node.js clients. The proxy identifies it by <code>User-Agent: openai-node/...</code> when a more specific <code>codex</code> string is absent.</td>
+</tr>
+</tbody>
+</table>
+<h3 id="windsurf">Windsurf </h3>
+<table>
+<thead>
+<tr>
+<th>Property</th>
+<th>Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Works</td>
+<td>Likely yes (unverified)</td>
+</tr>
+<tr>
+<td>Env var</td>
+<td><code>OPENAI_BASE_URL=http://localhost:8080</code></td>
+</tr>
+<tr>
+<td>API format</td>
+<td>OpenAI (<code>/v1/chat/completions</code>)</td>
+</tr>
+<tr>
+<td>User-Agent</td>
+<td>Unknown — verify by inspecting proxy logs after first request</td>
+</tr>
+<tr>
+<td>Notes</td>
+<td>Windsurf (by Codeium) is an AI-native IDE that uses OpenAI-compatible APIs. It is expected to respect <code>OPENAI_BASE_URL</code>. The exact User-Agent string should be verified empirically. The proxy will normalize any unrecognized User-Agent to its raw string value in the <code>tool</code> field.</td>
+</tr>
+</tbody>
+</table>
+<h3 id="github-copilot">GitHub Copilot </h3>
+<table>
+<thead>
+<tr>
+<th>Property</th>
+<th>Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Works</td>
+<td><strong>No</strong></td>
+</tr>
+<tr>
+<td>Env var</td>
+<td>Neither <code>OPENAI_BASE_URL</code> nor <code>ANTHROPIC_BASE_URL</code> has any effect</td>
+</tr>
+<tr>
+<td>Notes</td>
+<td>GitHub Copilot does not send requests to <code>api.openai.com</code> or <code>api.anthropic.com</code> directly. All Copilot traffic is routed through Microsoft's own proxy infrastructure at <code>copilot-proxy.githubusercontent.com</code> and related Microsoft endpoints. These URLs are hard-coded in the Copilot extension and are not configurable via environment variables. The proxy cannot intercept Copilot traffic without a network-level MITM (which is explicitly rejected in §1.2). The MCP-based approach in <code>cockpit_copilot/</code> is the only mechanism that works for Copilot.</td>
+</tr>
+</tbody>
+</table>
+<hr>
+<h2 id="11-what-cannot-be-observed">11. What Cannot Be Observed </h2>
+<p>The proxy is passive and observes only what travels through the HTTPS channel between the agent and the upstream LLM API. The following information is technically unavailable:</p>
+<h3 id="which-cursor-feature-originated-a-request">Which Cursor Feature Originated a Request </h3>
+<p><strong>Technical reason</strong>: Cursor sends all requests — chat, composer, and inline edit — through the same HTTP client using the same <code>OPENAI_BASE_URL</code> base URL. There is no request header, path parameter, or body field that differentiates which UI mode was active. All three features are functionally identical at the HTTP layer: a <code>POST /v1/chat/completions</code> with a messages array.</p>
+<p>The proxy therefore cannot report whether a session was started from Cursor Chat, Cursor Composer, or inline edit. All three appear as identical requests.</p>
+<h3 id="whether-the-user-accepted-or-rejected-agent-output">Whether the User Accepted or Rejected Agent Output </h3>
+<p><strong>Technical reason</strong>: the user's acceptance or rejection of a code change happens entirely within the Cursor or Claude Code UI, after the LLM response has been received. No additional API call is made when the user clicks "Accept" or "Reject." The proxy's window into a session ends when the response stream closes. Post-response user actions are invisible.</p>
+<h3 id="github-copilot-sessions">GitHub Copilot Sessions </h3>
+<p><strong>Technical reason</strong>: as described in §10, GitHub Copilot routes traffic through Microsoft's internal proxy. The agent's actual LLM requests never reach <code>api.openai.com</code> or <code>api.anthropic.com</code> — they go directly to Microsoft endpoints that Copilot has exclusive authorization to access. No publicly configurable base URL overrides these endpoints.</p>
+<h3 id="sessions-where-the-agent-crashed-before-receiving-the-first-response-chunk">Sessions Where the Agent Crashed Before Receiving the First Response Chunk </h3>
+<p><strong>Technical reason</strong>: the proxy writes a JSONL line only in the <code>upstreamResponse.on('end')</code> handler — i.e., only after the response stream closes normally. If the agent process crashes, is killed, or loses connectivity after sending a request but before any response chunk arrives, the upstream connection is also torn down (<code>upstreamResponse.on('error')</code> fires). The proxy receives no response data and writes nothing.</p>
+<p>The JSONL log will have a gap for that request, and the session record in the monitor server will not include the failed call. From the dashboard's perspective, the session's last visible request will be the one before the crash. The session will eventually transition from <code>running</code> to <code>waiting</code> to <code>finished</code> based on elapsed time (§5.3), not based on any explicit failure signal.</p>
+<p>This is one of the fundamental reliability differences between the proxy approach and the MCP approach: the MCP <code>fail_session</code> tool call is an explicit signal; the proxy's silence is ambiguous.</p>
+<h3 id="token-counts-for-requests-that-time-out">Token Counts for Requests That Time Out </h3>
+<p><strong>Technical reason</strong>: some LLM API requests time out on the upstream side before returning a <code>usage</code> field. The OpenAI and Anthropic APIs typically include usage in the final SSE chunk. If the connection drops before that chunk arrives, the proxy never receives token counts. In this case, <code>input_tokens</code>, <code>output_tokens</code>, and <code>total_tokens</code> are <code>0</code> in the JSONL line (or the line is not written at all if the stream was interrupted before <code>[DONE]</code>). Cost for such requests cannot be accurately computed.</p>
+<hr>
+<p><em>End of technical documentation.</em></p>
+
+      </div>
+      
+      
+    
+    
+    
+    
+    
+    
+  
+    </body></html>

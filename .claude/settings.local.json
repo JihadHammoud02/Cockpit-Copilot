@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python -c \"from cockpit_copilot.dashboard.app import CockpitApp; print\\('OK'\\)\")",
+      "Bash(python3 -c \"from cockpit_copilot.dashboard.app import CockpitApp; print\\('OK'\\)\")",
+      "Bash(sqlite3 /home/jihad/.cockpit/cockpit.sqlite \"DELETE FROM session_events; DELETE FROM sessions;\")"
+    ]
+  }
+}

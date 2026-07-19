@@ -1,0 +1,24 @@
+[project]
+name = "cockpit-copilot"
+version = "0.1.0"
+description = "MCP server for monitoring GitHub Copilot Agent sessions"
+requires-python = ">=3.11"
+dependencies = [
+    "mcp[cli]>=1.0",
+    "pydantic>=2.0",
+    "textual>=0.80",
+]
+
+[project.scripts]
+cockpit-server = "cockpit_copilot.server:mcp.run"
+cockpit-dashboard = "cockpit_copilot.dashboard.app:main"
+cockpit-setup = "cockpit_copilot.setup:main"
+
+[dependency-groups]
+dev = [
+    "pytest>=8.0",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"

@@ -1,0 +1,12 @@
+{
+  "servers": {
+    "cockpit-copilot": {
+      "type": "stdio",
+      "command": "python3",
+      "args": ["-m", "cockpit_copilot.server"],
+      "env": {
+        "COCKPIT_DB": "/home/jihad/.cockpit/cockpit.sqlite"
+      }
+    }
+  }
+}
